@@ -1,0 +1,672 @@
+@import url("../datasheet-system.css?wh-pwa=21ae2ae66d408265");
+@import url("../unit-art.css?wh-pwa=21ae2ae66d408265");
+
+/* V1's palette belongs to datasheets and datasheet details. The surrounding
+   V2 application keeps its existing navigation and generic-card palette. */
+:where(.unit-card.surface, .v2-detail-dialog:has(.unit-card), .v2-detail-dialog:has(.popup-weapon-profile), .v2-related-dialog) {
+  color-scheme: dark;
+  --ds-ui: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ds-data: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --header: 70px;
+  --bg: var(--book-bg, #0d0f0d);
+  --underhive: var(--book-canvas, #121512);
+  --panel: var(--book-panel, #191f1a);
+  --panel-2: var(--book-panel-raised, #252c25);
+  --ink: var(--book-ink, #e2dcc9);
+  --muted: var(--book-muted, #969589);
+  --green: var(--book-accent, #bfd58c);
+  --green-deep: var(--book-accent-deep, #7d9257);
+  --bronze: var(--book-metal, #8d7448);
+  --bronze-bright: var(--book-metal-bright, #c7ae75);
+  --pink: var(--book-signal, #d5488e);
+  --pink-deep: var(--book-signal-deep, #74143f);
+  --faction-gradient: linear-gradient(90deg, var(--book-accent, #c8df7f) 0 72%, var(--book-accent, #c8df7f) 74%, var(--book-signal, #c3167c) 82%, var(--book-signal, #c3167c) 100%);
+  --line: rgba(var(--book-ink-rgb, 216, 209, 191), .14);
+  --soft-line: rgba(var(--book-ink-rgb, 216, 209, 191), .08);
+  /* Composite V1's translucent surface over its original dark substrate,
+     independently of the accepted V2 application background. */
+  --glass: color-mix(in srgb, rgb(var(--book-panel-rgb, 26, 30, 27)) 94%, var(--bg));
+  --shadow: 0 26px 58px rgba(0, 0, 0, .46), 0 0 0 1px rgba(0, 0, 0, .48);
+  --radius: 2px;
+  --body-size: 17px;
+  --data-size: 14px;
+}
+
+.unit-card.surface {
+  color: var(--ink);
+  font: var(--body-size)/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+  text-rendering: optimizeLegibility;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow), inset 0 1px rgba(255,255,255,.04), inset 0 -1px rgba(0,0,0,.48);
+  scroll-margin-top: calc(var(--header) + 20px);
+}
+.unit-card.surface::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  pointer-events: none;
+}
+.unit-card.v2-current-card > .unit-header { border-left: 0; }
+
+/* Scoped copies of the V1 content/layout prerequisites used by
+   datasheet-system.css. Declarations intentionally match their V1 sources. */
+.unit-card :is(button, input) { font: inherit; color: inherit; }
+.unit-card :is(button, a) { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.unit-card :is(button, input, a):focus-visible { outline: 2px solid var(--pink); outline-offset: 4px; }
+.unit-card :is(.eyebrow, .source) {
+  color: var(--green);
+  font: 800 10px/1.5 ui-monospace, monospace;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+.unit-card .source { margin-top: 14px; color: var(--bronze-bright); font-size: 9px; }
+.unit-card :is(.term-button, .weapon-button) {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline dotted var(--green-deep) 2px;
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+.unit-card .points-row { display: flex; justify-content: space-between; gap: 16px; }
+.unit-card .points-row strong { color: var(--bronze-bright); white-space: nowrap; }
+.unit-card .points-option { padding-top: 8px; border-top: 1px solid var(--soft-line); }
+.unit-card .content-block { max-width: 860px; }
+.unit-card .content-block p { white-space: pre-line; }
+.unit-card .v2-field-value { color: inherit; }
+.unit-card :is(.weapon-row, .ds-cost-cell, .profile-base) .v2-field-value { font: inherit; }
+.unit-card .v2-field-label { color: var(--muted); }
+.unit-card .v2-field { border-bottom-color: var(--line); }
+.unit-card .v2-reference {
+  border-color: color-mix(in srgb, var(--green) 30%, var(--line));
+  border-radius: 0;
+  background: color-mix(in srgb, var(--green) 7%, transparent);
+  color: var(--ink);
+}
+.unit-card .v2-reference:hover {
+  border-color: color-mix(in srgb, var(--green) 60%, var(--line));
+  background: color-mix(in srgb, var(--green) 13%, transparent);
+}
+.unit-card .v2-token-list .v2-field-value {
+  border-color: var(--line);
+  border-radius: 0;
+  background: color-mix(in srgb, var(--green) 5%, transparent);
+  color: var(--muted);
+}
+.unit-card .v2-annotations {
+  border-left-color: var(--green);
+  background: color-mix(in srgb, var(--green) 7%, transparent);
+  color: var(--muted);
+}
+.unit-card .v2-card {
+  border-color: var(--line);
+  border-radius: 0;
+  background: var(--panel);
+  color: var(--ink);
+}
+.unit-card .v2-card > .v2-card-header {
+  border-bottom-color: var(--line);
+  background: color-mix(in srgb, var(--green) 5%, var(--panel));
+}
+.unit-card .v2-card-title { color: var(--ink); }
+.unit-card > .local-nav { display: none; }
+@media (min-width: 901px) {
+  .unit-card.ds-roster-card > .local-nav { display:flex; flex-wrap:wrap; gap:7px; padding:12px 18px; border-bottom:1px solid var(--line); }
+}
+.unit-card .local-tab {
+  min-height: 42px;
+  padding: 8px 13px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--panel-2);
+  font-weight: 700;
+  cursor: pointer;
+}
+.unit-card .local-tab:hover { border-color: var(--green-deep); }
+.unit-card .unit-part { scroll-margin-top: calc(var(--header) + 20px); }
+.unit-card .ability-list { display: grid; gap: 8px; }
+.unit-card .ability-choice-list { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 12px; }
+.unit-card .ability-choice { padding: 12px 13px; border: 1px solid var(--soft-line); background: rgba(var(--book-void-rgb, 8, 13, 10), .26); }
+.unit-card .ability-choice h6 { margin: 0 0 7px; color: var(--green); font: 750 16px Georgia, "Times New Roman", serif; }
+.unit-card .ability-choice p { margin: 0; }
+.unit-card .keyword-list { display: flex; flex-wrap: wrap; gap: 6px; }
+.unit-card .weapon-tags .weapon-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 0;
+  padding: 3px 5px;
+  border: 1px solid color-mix(in srgb, var(--green) 22%, transparent);
+  border-radius: 0;
+  background: color-mix(in srgb, var(--green) 5%, transparent);
+  color: var(--green);
+  font: 700 9px/1.2 var(--ds-data);
+  letter-spacing: .025em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.unit-card .profile-base {
+  margin: 0;
+  padding: 10px 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font: 700 11px/1.35 ui-monospace, monospace;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.unit-card .ds-composition-scope, .popup-weapon-profile .ds-composition-scope {
+  display:block;
+  margin:4px 0 7px;
+  color:var(--green);
+  font:700 11px/1.5 var(--ds-ui,ui-sans-serif,system-ui);
+  overflow-wrap:anywhere;
+}
+.unit-card .model-profile > .ds-composition-scope { margin:0; padding:8px 14px; background:var(--panel-2); }
+.unit-card .ds-effective-profile-group > .ds-composition-scope { margin:0; padding:8px 14px; background:var(--panel-2); }
+.unit-card .ds-selected-loadout { margin:6px 0 12px; padding-left:20px; font-size:12px; line-height:1.7; overflow-wrap:anywhere; }
+.unit-card .ds-composition-member { margin-bottom:12px; }
+.unit-card .ds-granted-ability,
+.unit-card .ds-profile-quantity {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0;
+  padding: 9px 14px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font: 700 10px/1.35 var(--ds-data);
+  letter-spacing: .035em;
+}
+.unit-card .ds-granted-ability b { color: var(--green); text-transform: uppercase; }
+.unit-card .ds-granted-ability span { color: var(--ink); font-size: 13px; }
+.unit-card .ds-rule-reference-label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--muted);
+  font: 800 10px/1 var(--ds-data);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.unit-card .ability p > .term-button:first-child {
+  display: block;
+  width: 100%;
+  margin-bottom: 7px;
+  color: var(--ink);
+  font: 750 17px/1.2 var(--ds-ui);
+  text-align: left;
+  text-decoration: none;
+}
+.unit-card .ds-ability-kind {
+  display: block;
+  margin-top: 8px;
+  color: var(--muted);
+  font: 800 9px/1.2 var(--ds-data);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+/* Effective values retain their factual wrappers while using the V1 numeric
+   hierarchy. Modifier provenance remains visible directly below the value. */
+.unit-card .ds-effective-value { display: block; }
+.unit-card .ds-modifier-breakdown {
+  display: block;
+  margin-top: 4px;
+  color: var(--green);
+  font: 700 9px/1.3 var(--ds-data);
+  letter-spacing: .035em;
+  overflow-wrap: anywhere;
+}
+.unit-card .weapon-row .ds-modifier-breakdown { font-size: 8px; }
+.unit-card .statline .ds-modifier-breakdown { margin-top: 4px; font-size: 8px; }
+
+/* A narrow two-column card must not clip the last weapon statistic. Keep the
+   weapon name flexible while reserving enough room for the full Range value. */
+@container (min-width: 761px) and (max-width: 900px) {
+  .unit-card .weapon-row {
+    grid-template-columns: minmax(0, 2.35fr) minmax(56px, .56fr) repeat(5, minmax(44px, .56fr));
+  }
+  .unit-card .weapon-row > div { padding-inline: 6px; font-size: 13px; }
+  .unit-card .weapon-row:not(.weapon-head) > div:first-child { font-size: 15px; }
+  .unit-card .weapon-head > div { font-size: 10px; }
+}
+.unit-card .weapon-row .ds-effective-value {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+/* Personal-roster state remains part of the datasheet header rather than
+   becoming a second card below the V1 presentation. */
+.unit-card .ds-roster-context {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin: 0;
+  padding: 8px 28px;
+  color: var(--muted);
+  font: 650 13px/1.45 var(--ds-ui);
+  letter-spacing: .025em;
+}
+.unit-card .ds-roster-context > * { margin: 0; }
+.unit-card .ds-roster-context :is(a, .v2-reference) {
+  display: inline;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--green);
+  font: inherit;
+  text-decoration: underline dotted var(--green-deep) 1px;
+  text-underline-offset: 3px;
+}
+.unit-card .ds-roster-badge {
+  padding: 3px 6px;
+  border: 1px solid color-mix(in srgb, var(--bronze-bright) 52%, transparent);
+  color: var(--bronze-bright);
+  font: 800 9px/1 var(--ds-data);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+/* Cost choices stay legible in the header without overpowering the unit
+   identity or forcing a second full-width row. */
+.unit-card.ds-layout .points.ds-cost {
+  width: min(100%, 520px);
+  max-width: 520px;
+  min-width: 0;
+  justify-self: end;
+}
+.unit-card.ds-layout .ds-cost-grid { grid-template-columns: repeat(auto-fit, minmax(min(112px, 100%), 1fr)); }
+.unit-card.ds-layout .ds-cost-cell { padding: 11px 13px; }
+.unit-card.ds-layout .ds-cost-cell strong { margin-top: 5px; font-size: 23px; }
+.unit-card .ds-cost-schedule { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-column: 1 / -1; }
+.unit-card .ds-cost-schedule > small { grid-column: 1 / -1; padding: 6px 12px; font: 700 9px/1.4 var(--ds-data); color: var(--muted); }
+.unit-card .ds-model-metadata { margin: 12px 0 0; color: var(--muted); font: 500 12px/1.5 var(--ds-ui); }
+.unit-card .ds-model-metadata > summary { cursor: pointer; }
+.unit-card .ds-model-metadata .profile-base { margin: 6px 0 0; }
+
+/* Effective roster effects are a compact factual footer. */
+.unit-card .ds-effect-summary {
+  margin: 0;
+  padding: 14px 28px 16px;
+  border-top: 1px solid var(--line);
+  background: color-mix(in srgb, var(--green) 4%, transparent);
+  color: var(--muted);
+  font: 600 13px/1.5 var(--ds-ui);
+}
+.unit-card .unit-part > h4 .v2-field-value { font: inherit; color: inherit; }
+.unit-card .ds-effective-metric { margin: 0; padding: 6px 14px; font: 600 12px/1.4 var(--ds-ui); }
+.unit-card .ds-effective-metric .v2-field-value { font: inherit; }
+.unit-card .ds-effect-summary p { margin: 6px 0; }
+.unit-card .ds-effect-summary > :first-child { margin-top: 0; }
+.unit-card .ds-effect-summary > :last-child { margin-bottom: 0; }
+.unit-card details.ds-effect-summary > summary {
+  color: var(--green);
+  cursor: pointer;
+  font-weight: 800;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.unit-card .ds-related-rules {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 14px 28px 16px;
+  border-top: 1px solid var(--line);
+  background: rgba(0,0,0,.13);
+}
+.unit-card .ds-related-rules > :is(p, span) { margin: 0 auto 0 0; color: var(--muted); font-size: 11px; }
+.unit-card .ds-related-rules button {
+  min-height: 38px;
+  padding: 8px 12px;
+  border: 1px solid color-mix(in srgb, var(--green) 42%, var(--line));
+  border-radius: 0;
+  background: color-mix(in srgb, var(--green) 8%, var(--panel));
+  color: var(--ink);
+  font: 800 10px/1.2 var(--ds-data);
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+.unit-card .ds-related-rules button:hover { border-color: var(--pink); background: color-mix(in srgb, var(--pink) 7%, var(--panel)); }
+
+/* Related rules use the same dark native-dialog language as V1 full-entry
+   popups, scoped so generic V2 dialogs retain their existing presentation. */
+.v2-related-dialog {
+  width: min(760px, calc(100vw - 48px));
+  max-width: min(760px, calc(100vw - 48px));
+  max-height: calc(100dvh - 64px);
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-top: 4px solid var(--green-deep);
+  border-radius: 0;
+  background:
+    radial-gradient(circle at 100% 0, rgba(var(--book-signal-rgb, 213, 72, 142), .1), transparent 280px),
+    var(--panel);
+  color: var(--ink);
+  box-shadow: 0 40px 120px rgba(0,0,0,.88), 0 0 0 1px rgba(var(--book-metal-bright-rgb, 199, 174, 117), .36);
+}
+.v2-related-dialog::backdrop { background: rgba(var(--book-void-rgb, 4, 7, 4), .84); backdrop-filter: blur(3px); }
+.v2-related-dialog[open] { display: flex; flex-direction: column; }
+.v2-related-dialog .v2-dialog-bar {
+  border-bottom: 1px solid var(--line);
+  background: rgba(var(--book-void-rgb, 10, 14, 11), .86);
+  color: var(--ink);
+}
+.v2-related-dialog .v2-dialog-bar .v2-icon-button {
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--panel-2);
+  color: var(--ink);
+}
+.v2-related-dialog .v2-dialog-content {
+  padding: 22px 24px 26px;
+  overflow: auto;
+  scrollbar-color: var(--green-deep) var(--bg);
+}
+.v2-related-dialog :is(h2, h3) { margin: 0 0 16px; color: var(--ink); font: 700 25px/1.1 Georgia, "Times New Roman", serif; }
+.v2-related-dialog label { display: grid; gap: 7px; color: var(--muted); font: 800 10px/1.3 var(--ds-data); letter-spacing: .07em; text-transform: uppercase; }
+.v2-related-dialog select {
+  min-height: 42px;
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--panel-2);
+  color: var(--ink);
+}
+.v2-related-dialog :is(ul, .v2-roster-list) { display: grid; gap: 8px; margin: 18px 0 0; padding: 0; list-style: none; }
+.v2-related-dialog :is(li, .v2-roster-list > li) { padding: 11px 12px; border: 1px solid var(--line); background: rgba(0,0,0,.14); }
+.v2-related-dialog .v2-compatible { padding: 0; border: 0; }
+.v2-related-dialog :is(.v2-compatible-help, .v2-compatible-detachment) { color: var(--muted); }
+.v2-related-dialog .v2-compatible-item { border-radius: 0; }
+.v2-related-dialog .v2-reference {
+  color: var(--green);
+  background: var(--panel-2);
+  border-color: var(--line);
+  border-radius: 0;
+  font: 700 11px/1.4 var(--ds-ui);
+}
+.v2-related-dialog .v2-reference:hover { background: color-mix(in srgb, var(--green) 10%, var(--panel)); border-color: var(--green-deep); }
+.v2-related-dialog .v2-applicability { border: 1px solid var(--line); border-radius: 0; background: var(--panel); }
+.v2-related-dialog .v2-applicability-match { color: var(--green); }
+.v2-related-dialog .v2-applicability-conditional { color: var(--bronze-bright); }
+
+/* Native V2 detail dialogs use the V1 full-entry surface when their content
+   is a datasheet. Other V2 detail cards keep the generic light treatment. */
+.v2-detail-dialog:has(:is(.unit-card, .popup-weapon-profile)) {
+  width: min(1120px, calc(100vw - 48px));
+  max-width: min(1120px, calc(100vw - 48px));
+  max-height: calc(100dvh - 64px);
+  overflow: hidden;
+  border: 0;
+  border-top: 4px solid var(--green-deep);
+  border-radius: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 100% 0, rgba(var(--book-signal-rgb, 213, 72, 142), .12), transparent 320px),
+    radial-gradient(circle at 0 100%, rgba(var(--book-accent-deep-rgb, 125, 146, 87), .12), transparent 360px),
+    var(--panel);
+  box-shadow: 0 40px 120px rgba(0,0,0,.88), 0 0 0 1px rgba(var(--book-metal-bright-rgb, 199, 174, 117), .36);
+}
+.v2-detail-dialog:has(:is(.unit-card, .popup-weapon-profile))::backdrop { background: rgba(var(--book-void-rgb, 4, 7, 4), .84); backdrop-filter: blur(3px); }
+.v2-detail-dialog:has(:is(.unit-card, .popup-weapon-profile)) .v2-dialog-bar {
+  border-bottom: 1px solid var(--line);
+  background: rgba(var(--book-void-rgb, 10, 14, 11), .86);
+  color: var(--ink);
+}
+.v2-detail-dialog:has(:is(.unit-card, .popup-weapon-profile)) .v2-dialog-bar .v2-icon-button {
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--panel-2);
+  color: var(--ink);
+}
+.v2-detail-dialog:has(:is(.unit-card, .popup-weapon-profile)) .v2-dialog-content {
+  padding: clamp(12px, 2vw, 24px);
+  scrollbar-color: var(--green-deep) var(--bg);
+}
+.v2-detail-dialog:has(.popup-weapon-profile) {
+  width: min(590px, calc(100vw - 28px));
+  max-width: min(590px, calc(100vw - 28px));
+}
+.v2-detail-dialog:has(.popup-weapon-profile) .v2-dialog-content { padding: 0; }
+.popup-weapon-profile.v2-card {
+  padding: 20px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+}
+.popup-weapon-profile .v2-field-value { color: inherit; font: inherit; }
+.popup-weapon-profile h3 {
+  margin: 0 0 8px;
+  padding-right: 46px;
+  color: var(--ink);
+  font: 700 24px Georgia, "Times New Roman", serif;
+  letter-spacing: -.015em;
+}
+.popup-weapon-profile :is(.term-button, .weapon-button) {
+  border: 0;
+  background: none;
+  padding: 0;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  text-decoration: underline dotted var(--green-deep) 2px;
+  text-underline-offset: 4px;
+}
+.popup-weapon-profile .weapon-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+.popup-weapon-profile .weapon-tag {
+  min-height: 0;
+  padding: 3px 5px;
+  border: 1px solid color-mix(in srgb, var(--green) 22%, transparent);
+  border-radius: 0;
+  background: color-mix(in srgb, var(--green) 5%, transparent);
+  color: var(--green);
+  font: 700 9px/1.2 var(--ds-data);
+  letter-spacing: .025em;
+  text-decoration: none;
+}
+.popup-weapon-profile .ds-weapon-mode {
+  display: block;
+  margin-top: 7px;
+  color: var(--muted);
+  font: 800 9px/1.2 var(--ds-data);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .unit-card.surface { --header: 64px; --body-size: 16.5px; }
+  .unit-card > .local-nav {
+    position: sticky;
+    z-index: 50;
+    top: var(--app-header-bottom, calc(var(--header) + env(safe-area-inset-top)));
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 7px;
+    margin: 14px -8px 4px;
+    padding: 8px;
+    overflow-x: auto;
+    overscroll-behavior-inline: contain;
+    scroll-padding-inline: 8px;
+    touch-action: pan-x pan-y;
+    background: var(--panel-2);
+    border-block: 1px solid color-mix(in srgb,var(--faction-primary-bright,var(--green)) 46%,var(--line));
+    box-shadow: 0 10px 24px rgba(0,0,0,.42);
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .unit-card > .local-nav::-webkit-scrollbar { display: none; }
+  .unit-card > .local-nav .local-tab {
+    flex: 0 0 auto;
+    min-height: 38px;
+    padding: 8px 11px;
+    border: 1px solid color-mix(in srgb,var(--faction-primary-bright,var(--green)) 34%,var(--line));
+    background: color-mix(in srgb,var(--panel) 82%,var(--underhive));
+    color: var(--ink);
+    white-space: nowrap;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: .025em;
+  }
+  .unit-card > .local-nav .datasheet-nav-command {
+    border-color: color-mix(in srgb,var(--bronze-bright) 56%,var(--line));
+    color: var(--bronze-bright);
+  }
+}
+
+@media (max-width: 800px) {
+  .unit-card.surface {
+    text-rendering: auto;
+    box-shadow: inset 0 1px rgba(255,255,255,.04), inset 0 -1px rgba(0,0,0,.48);
+  }
+  .unit-card .ds-effect-summary,
+  .unit-card .ds-related-rules { padding-inline: 15px; }
+  .unit-card .ds-related-rules { align-items: stretch; flex-direction: column; }
+  .unit-card .ds-related-rules > :is(p, span) { margin-right: 0; }
+  .unit-card .ds-related-rules button { width: 100%; }
+  .v2-detail-dialog:has(.unit-card) {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    border: 0;
+  }
+  .v2-detail-dialog:has(.unit-card) .v2-dialog-content { padding: 10px; }
+  .v2-related-dialog {
+    width: calc(100vw - 20px);
+    max-width: calc(100vw - 20px);
+    max-height: calc(100dvh - 24px);
+  }
+  .v2-related-dialog .v2-dialog-content { padding: 18px 16px 22px; }
+}
+
+@media (max-width: 480px) {
+  .popup-weapon-profile.v2-card { padding: 18px 14px 16px; }
+  .popup-weapon-profile h3 { margin-bottom: 7px; font-size: 23px; }
+}
+
+@media print {
+  .unit-card.surface { box-shadow: none; }
+  .unit-card > .local-nav { display: none !important; }
+}
+
+/* Profile permalinks belong to their weapon row, not the datasheet header. */
+.unit-card .ds-profile-permalink {
+  position: static;
+  display: inline-block;
+  min-width: 0;
+  min-height: 0;
+  margin-left: 6px;
+  padding: 2px 4px;
+  border: 0;
+  color: inherit;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.unit-card .shared-abilities { display: grid; gap: 11px; }
+.unit-card .ability.shared-abilities { padding: 0; border: 0; background: none; }
+.unit-card .shared-abilities > p { display: block; margin: 0; }
+.unit-card .ds-shared-rule-group { display: block; margin-bottom: 11px; }
+.unit-card .ds-shared-rule-group .ds-rule-reference-label {
+  display: block;
+  margin: 0 0 7px;
+  color: var(--ink);
+  font: 750 17px/1.2 var(--ds-ui);
+  letter-spacing: normal;
+}
+.unit-card .ds-shared-rule-group .term-button {
+  display: inline-flex;
+  padding: 6px 9px;
+  border: 1px solid color-mix(in srgb,var(--green) 30%,var(--line));
+  border-radius: 2px;
+  background: color-mix(in srgb,var(--green) 7%,transparent);
+  color: var(--ink);
+  font: 750 11px/1.2 var(--ds-data);
+  text-decoration: none;
+}
+.unit-card .ability > p > .term-button {
+  border: 0;
+  padding: 0;
+  background: none;
+}
+.unit-card .weapon-name .weapon-button,
+.unit-card .ds-selected-loadout .ds-equipment-link {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.unit-card .weapon-name .ds-weapon-mode {
+  display: inline;
+  margin-left: 6px;
+  color: var(--muted);
+  font: 700 9px/1.2 var(--ds-data);
+}
+
+/* Explicit canonical option/weapon bindings, within their normal-book group. */
+.unit-card .ds-option-cost { display: inline-block; margin-left: 8px; color: var(--ink); white-space: nowrap; }
+.unit-card .ds-bound-weapon-ability { padding: 10px; border-left: 2px solid var(--green); background: color-mix(in srgb,var(--green) 7%,transparent); }
+.unit-card .ds-bound-weapon-ability p { margin: 0; }
+.unit-card .ds-enhancement-restriction {
+  margin: 8px 0;
+  padding: 6px 9px;
+  border-left: 2px solid var(--green);
+  color: var(--muted);
+  font-size: 12px;
+}
+.unit-card .ds-source-text > p { margin: 0; white-space: pre-line; }
+.unit-card .ds-source-text-list { margin: 8px 0; padding-left: 18px; list-style: none; }
+.unit-card .ds-source-text-list > li { white-space: pre-line; }
+
+/* Physical roster gains use one accent; canonical Full Army Book cards retain
+   their original layout. The plus sign carries meaning without color. */
+.ds-roster-card { --ds-gained-accent: #c7ae75; }
+.ds-roster-card .ability, .ds-roster-card .ability:nth-child(even),
+.ds-roster-card .ds-bound-weapon-ability { border-left: 0; }
+.ds-roster-card .ds-composition-scope { color: var(--muted); }
+.ds-roster-card .ds-gained-legend { margin: 8px 14px; color: var(--muted); font-size: 11px; }
+.ds-roster-card .ds-gained-overview { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin: 8px 14px; }
+.ds-roster-card .ds-gained-overview .ds-effective-unit-metric { margin: 0; }
+.ds-roster-card .ds-gained-recipient { display: inline; margin-left: 6px; color: var(--muted); font: 500 11px/1.5 var(--ds-ui); overflow-wrap: anywhere; }
+.ds-roster-card .ds-gained-control { position: relative; display: inline-flex; align-items: baseline; max-width: 100%; }
+.ds-roster-card .ds-gained-chip { display: inline-block; min-height: 0; padding: 3px 5px; border: 1px solid currentColor; border-radius: 0; background: transparent; color: var(--ds-gained-accent); font: 700 9px/1.2 var(--ds-data); letter-spacing: .025em; text-align: left; white-space: nowrap; }
+.ds-roster-card button.ds-gained-chip { cursor: pointer; }
+.ds-roster-card .ds-gained-chip:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.ds-roster-card .ds-gained-tooltip:not([hidden]) { display: block; position: absolute; left: 0; top: 100%; z-index: 40; width: max-content; max-width: min(280px, 75vw); padding: 10px; border: 1px solid var(--ds-gained-accent); border-radius: 5px; background: var(--panel, #161a19); color: var(--ink); font: 500 12px/1.6 var(--ds-ui); white-space: normal; overflow-wrap: anywhere; box-shadow: 0 5px 15px #0006; }
+.ds-roster-card .ds-gained-tooltip[hidden], .ds-roster-card [hidden] { display: none !important; }
+.ds-roster-card .ds-gained-tooltip p { margin: 0; }
+.ds-roster-card .ds-gained-value { color: var(--ds-gained-accent); }
+.ds-roster-card .ds-gained-weapon-summary { margin: 5px 0 10px; color: var(--ds-gained-accent); font: 600 12px/1.6 var(--ds-ui); }
+.ds-roster-card .weapon-tags { display: flex; flex-wrap: wrap; gap: 5px; overflow: visible; }
+.ds-roster-card .ds-instance-price { display: block; font-size: 16px; }
+.ds-roster-card .ds-instance-enhancement-price { display: block; font-size: 12px; line-height: 1.6; }
+.ds-roster-card .ds-gained-source { padding: 12px; margin: 10px 0; border-left: 3px solid var(--ds-gained-accent); }
+.ds-roster-card .ds-gained-source-heading { margin: 0 0 8px; color: var(--ds-gained-accent); font: 700 14px/1.6 var(--ds-ui); }
+.ds-roster-card details.ds-gained-source > summary { cursor: pointer; }
+.ds-roster-card .ds-attached-rule { margin: 10px 0; }
+.ds-roster-card .ds-attached-rule > h5 { display: inline; }
+.ds-roster-card .ds-attached-rule > h5::after { content: ': '; }
+.ds-roster-card .ds-attached-rule > [data-attached-rule-text] { margin-top: 4px; }
+
+.ds-roster-card .ds-gained-chip .v2-field-value { color: var(--ds-gained-accent); font: inherit; }
+.ds-roster-card .ds-gained-chip > .ds-modifier-breakdown { display: inline; margin: 0; font: inherit; }
+.ds-roster-card .statline .stat .ds-gained-control { display: inline-flex; margin-top: 0; }
+.ds-roster-card .statline .stat .ds-gained-chip { margin-top: 0; color: var(--ds-gained-accent); font: 700 11px/1.5 var(--ds-ui); }
+.ds-roster-card .statline .stat .ds-gained-tooltip:not([hidden]) { margin-top: 0; color: var(--ink); font: 500 12px/1.6 var(--ds-ui); }
+.ds-roster-card .ds-enhancement-restriction { border-left-color: var(--ds-gained-accent); }
+
+.ds-roster-card .ds-gained-chip > a.v2-reference{color:inherit;background:transparent;border:0;padding:0;font:inherit}
+/* The full roster Stratagem reference is populated on first opening. */
+.unit-card details.ds-roster-stratagems > summary { cursor:pointer; }
+.unit-card details.ds-roster-stratagems > summary h4 { display:inline; }
+
+/* Empty context retains canonical hidden option metadata without a visual strip. */
+.unit-card .ds-roster-context[hidden] { display:none; }

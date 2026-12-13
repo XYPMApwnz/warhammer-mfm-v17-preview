@@ -1,0 +1,804 @@
+{
+  "schema": 1,
+  "id": "dark-angels",
+  "title": "Dark Angels",
+  "shortTitle": "Dark Angels Rules",
+  "edition": "11E",
+  "coverImage": "assets/dark-angels-cover-800.webp",
+  "entryCoverImage": "assets/dark-angels-cover-480.webp",
+  "reviewEntry": true,
+  "generatedMobile": true,
+  "mobileRelatedRulesSource": true,
+  "customApp": true,
+  "rosterSupport": true,
+  "rosterCatalog": {
+    "inferExactWargearAbilitySelections": true,
+    "inferCanonicalDetachmentRuleIds": true,
+    "weaponClassMemberships": [
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-assault-intercessor-squad",
+        "profileIds": [
+          "unit-assault-intercessor-squad-profile-08f1080123",
+          "unit-assault-intercessor-squad-profile-d02e622c84"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-intercessor-squad",
+        "profileIds": [
+          "unit-intercessor-squad-profile-08f1080123",
+          "unit-intercessor-squad-profile-d02e622c84"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-tactical-squad",
+        "profileIds": [
+          "unit-tactical-squad-profile-08f1080123",
+          "unit-tactical-squad-profile-d02e622c84",
+          "unit-tactical-squad-profile-8dbc185d71",
+          "unit-tactical-squad-profile-1e3f9b192c",
+          "unit-tactical-squad-profile-77dd772646",
+          "unit-tactical-squad-profile-34448b0b0f"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-captain",
+        "profileIds": [
+          "unit-captain-profile-08f1080123",
+          "unit-captain-profile-d02e622c84"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-captain-with-jump-pack",
+        "profileIds": [
+          "unit-captain-with-jump-pack-profile-08f1080123",
+          "unit-captain-with-jump-pack-profile-d02e622c84"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-chaplain-with-jump-pack",
+        "profileIds": [
+          "unit-chaplain-with-jump-pack-profile-08f1080123",
+          "unit-chaplain-with-jump-pack-profile-d02e622c84"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-lieutenant",
+        "profileIds": [
+          "unit-lieutenant-profile-08f1080123",
+          "unit-lieutenant-profile-d02e622c84"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-assault-intercessors-with-jump-packs",
+        "profileIds": [
+          "unit-assault-intercessors-with-jump-packs-profile-08f1080123",
+          "unit-assault-intercessors-with-jump-packs-profile-d02e622c84"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-bladeguard-veteran-squad",
+        "profileIds": [
+          "unit-bladeguard-veteran-squad-profile-08f1080123",
+          "unit-bladeguard-veteran-squad-profile-d02e622c84"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-devastator-squad",
+        "profileIds": [
+          "unit-devastator-squad-profile-77dd772646",
+          "unit-devastator-squad-profile-34448b0b0f",
+          "unit-devastator-squad-profile-08f1080123",
+          "unit-devastator-squad-profile-d02e622c84"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-hellblaster-squad",
+        "profileIds": [
+          "unit-hellblaster-squad-profile-08f1080123",
+          "unit-hellblaster-squad-profile-d02e622c84",
+          "unit-hellblaster-squad-profile-5b1d4f267f",
+          "unit-hellblaster-squad-profile-3c2b454332"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-inceptor-squad",
+        "profileIds": [
+          "unit-inceptor-squad-profile-94b795ddda",
+          "unit-inceptor-squad-profile-babc18b0b0"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-vanguard-veteran-squad-with-jump-packs",
+        "profileIds": [
+          "unit-vanguard-veteran-squad-with-jump-packs-profile-08f1080123",
+          "unit-vanguard-veteran-squad-with-jump-packs-profile-d02e622c84"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-dreadnought",
+        "profileIds": [
+          "unit-dreadnought-profile-90ae45be73",
+          "unit-dreadnought-profile-ef9ba8af9f"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-redemptor-dreadnought",
+        "profileIds": [
+          "unit-redemptor-dreadnought-profile-0b243e1d7c",
+          "unit-redemptor-dreadnought-profile-b03a49fe36"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-repulsor-executioner",
+        "profileIds": [
+          "unit-repulsor-executioner-profile-0b243e1d7c",
+          "unit-repulsor-executioner-profile-b03a49fe36"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-stormraven-gunship",
+        "profileIds": [
+          "unit-stormraven-gunship-profile-516d01741e",
+          "unit-stormraven-gunship-profile-9d488abab4"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-astraeus",
+        "profileIds": [
+          "unit-astraeus-profile-67c3429bb7",
+          "unit-astraeus-profile-c36b6ff22e"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-ravenwing-command-squad",
+        "profileIds": [
+          "unit-ravenwing-command-squad-profile-ea4cc1ffbb",
+          "unit-ravenwing-command-squad-profile-5fbb21ba39"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-lion-eljonson",
+        "profileIds": [
+          "unit-lion-eljonson-profile-2e2d12a64e"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-sammael",
+        "profileIds": [
+          "unit-sammael-profile-3424af3922"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-deathwing-terminator-squad",
+        "profileIds": [
+          "unit-deathwing-terminator-squad-profile-30870521c7",
+          "unit-deathwing-terminator-squad-profile-04315a456f"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-land-speeder-vengeance",
+        "profileIds": [
+          "unit-land-speeder-vengeance-profile-c1e8a4e9a7",
+          "unit-land-speeder-vengeance-profile-bdac25db78"
+        ]
+      },
+      {
+        "id": "weapon-class-plasma",
+        "unitId": "unit-ravenwing-black-knights",
+        "profileIds": [
+          "unit-ravenwing-black-knights-profile-ea4cc1ffbb",
+          "unit-ravenwing-black-knights-profile-5fbb21ba39"
+        ]
+      }
+    ]
+  },
+  "assetVersions": {
+    "book": 4,
+    "app": 8,
+    "rosterFilter": 3,
+    "armyBook": 20,
+    "rosterContext": 20,
+    "relatedRules": 18,
+    "ruleFacts": 5
+  },
+  "factionKeyword": "DARK ANGELS",
+  "dependencies": [
+    "space-marines"
+  ],
+  "currentDatasheetsOnly": true,
+  "dependencyDatasheets": {
+    "render": true,
+    "groupByBook": false,
+    "currentOnly": true,
+    "excludeAnyKeywords": [
+      "IMPERIAL FISTS",
+      "IRON HANDS",
+      "RAVEN GUARD",
+      "SALAMANDERS",
+      "ULTRAMARINES",
+      "WHITE SCARS"
+    ],
+    "keywordOverlays": [
+      {
+        "keyword": "DEATHWING",
+        "unitIds": [
+          "unit-captain-in-terminator-armour",
+          "unit-bladeguard-veteran-squad",
+          "unit-vanguard-veteran-squad-with-jump-packs",
+          "unit-sternguard-veteran-squad",
+          "unit-terminator-assault-squad",
+          "unit-terminator-squad",
+          "unit-dreadnought",
+          "unit-redemptor-dreadnought",
+          "unit-ballistus-dreadnought",
+          "unit-brutalis-dreadnought",
+          "unit-land-raider",
+          "unit-land-raider-crusader",
+          "unit-land-raider-redeemer",
+          "unit-repulsor",
+          "unit-repulsor-executioner",
+          "unit-librarian-in-terminator-armour",
+          "unit-chaplain-in-terminator-armour",
+          "unit-bladeguard-ancient",
+          "unit-ancient-in-terminator-armor"
+        ]
+      },
+      {
+        "keyword": "RAVENWING",
+        "unitIds": [
+          "unit-invader-atv",
+          "unit-outrider-squad",
+          "unit-storm-speeder-hailstrike",
+          "unit-storm-speeder-thunderstrike",
+          "unit-storm-speeder-hammerstrike",
+          "unit-stormhawk-interceptor",
+          "unit-stormtalon-gunship",
+          "unit-stormraven-gunship",
+          "unit-chaplain-on-bike",
+          "unit-land-speeder"
+        ]
+      }
+    ],
+    "canonicalPublicationTitleUnitIds": [
+      "unit-centurion-devastator-squad",
+      "unit-repulsor-executioner"
+    ],
+    "relationAdds": [
+      {
+        "sourceId": "unit-ancient",
+        "role": "support",
+        "targetId": "unit-inner-circle-companions"
+      },
+      {
+        "sourceId": "unit-apothecary",
+        "role": "support",
+        "targetId": "unit-inner-circle-companions"
+      },
+      {
+        "sourceId": "unit-lieutenant",
+        "role": "support",
+        "targetId": "unit-inner-circle-companions"
+      },
+      {
+        "sourceId": "unit-ancient-in-terminator-armor",
+        "role": "support",
+        "targetId": "unit-deathwing-knights"
+      },
+      {
+        "sourceId": "unit-ancient-in-terminator-armor",
+        "role": "support",
+        "targetId": "unit-deathwing-terminator-squad"
+      }
+    ]
+  },
+  "dependencyDetachments": {
+    "render": true,
+    "chapterKeyword": "DARK ANGELS",
+    "expected": 16
+  },
+  "datasheetCategoryLabels": {
+    "Epic Hero": "Epic Heroes",
+    "Character": "Characters",
+    "Dedicated Transport": "Dedicated Transports"
+  },
+  "armyRuleBindings": [
+    {
+      "id": "army-rule-oath-of-moment",
+      "sourceId": "oath-of-moment",
+      "termId": "space-marines-army-rule-oath-of-moment"
+    },
+    {
+      "id": "army-rule-the-unforgiven",
+      "sourceId": "army-rule-the-unforgiven"
+    }
+  ],
+  "armyRuleTermIds": {
+    "Oath of Moment": "space-marines-army-rule-oath-of-moment"
+  },
+  "compactSharedAbilities": [
+    "Oath of Moment",
+    "Anti",
+    "Blast",
+    "Deadly Demise",
+    "Deep Strike",
+    "Devastating Wounds",
+    "Feel No Pain",
+    "Fights First",
+    "Hazardous",
+    "Ignores Cover",
+    "Leader",
+    "Lethal Hits",
+    "Pistol",
+    "Precision",
+    "Rapid Fire",
+    "Sustained Hits",
+    "Torrent",
+    "Twin-linked"
+  ],
+  "detachmentQualifiedEnhancementPoints": true,
+  "expected": {
+    "matchedDetachments": 24,
+    "factionPackDetachments": 5,
+    "codexDatasheets": 16,
+    "legendsDatasheets": 3
+  },
+  "sources": {
+    "factionPack": "content/dark-angels-faction-pack.en.json",
+    "codexDatasheets": "content/dark-angels-codex-datasheets.en.json",
+    "relatedRules": "content/dark-angels-related-rules.en.json",
+    "manifest": "sources/source-manifest.json",
+    "codexParity": "content/dark-angels-codex-parity.en.json",
+    "effectContracts": "sources/dark-angels-effect-contracts.v1.json",
+    "mfmCurrentCapture": "../../mfm/sources/v1.6/dark-angels.json"
+  },
+  "generatedOutputs": [
+    {
+      "class": "GENERATED_RELATED_RULES_MARKUP",
+      "producer": "books/shared/tools/build-army-book.mjs",
+      "paths": [
+        "mobile/related-rules.inc"
+      ],
+      "required": true,
+      "tracked": true,
+      "lifecycle": "NORMAL_BUILD_OUTPUT"
+    }
+  ],
+  "relationTargetDispositions": [
+    {
+      "sourceId": "unit-captain-in-gravis-armour",
+      "role": "leader",
+      "title": "INDOMITOR KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-captain-in-phobos-armour",
+      "role": "leader",
+      "title": "SPECTRUS KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-captain-in-terminator-armour",
+      "role": "leader",
+      "title": "DEATHWATCH TERMINATOR SQUAD",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-captain-with-jump-pack",
+      "role": "leader",
+      "title": "SANGUINARY GUARD",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-captain-with-jump-pack",
+      "role": "leader",
+      "title": "TALONSTRIKE KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-captain",
+      "role": "leader",
+      "title": "CRUSADER SQUAD",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-captain",
+      "role": "leader",
+      "title": "DEATHWATCH VETERANS",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-captain",
+      "role": "leader",
+      "title": "DECIMUS KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-captain",
+      "role": "leader",
+      "title": "FORTIS KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-captain",
+      "role": "leader",
+      "title": "SWORD BRETHREN SQUAD",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-captain",
+      "role": "leader",
+      "title": "VICTRIX HONOUR GUARD",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-chaplain-in-terminator-armour",
+      "role": "leader",
+      "title": "DEATHWATCH TERMINATOR SQUAD",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-chaplain-with-jump-pack",
+      "role": "leader",
+      "title": "DEATH COMPANY MARINES WITH JUMP PACKS",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-chaplain-with-jump-pack",
+      "role": "leader",
+      "title": "TALONSTRIKE KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-chaplain",
+      "role": "leader",
+      "title": "CRUSADER SQUAD",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-chaplain",
+      "role": "leader",
+      "title": "DEATH COMPANY MARINES",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-chaplain",
+      "role": "leader",
+      "title": "DEATH COMPANY MARINES WITH BOLT RIFLES",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-chaplain",
+      "role": "leader",
+      "title": "DEATHWATCH VETERANS",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-chaplain",
+      "role": "leader",
+      "title": "DECIMUS KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-chaplain",
+      "role": "leader",
+      "title": "FORTIS KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-chaplain",
+      "role": "leader",
+      "title": "SWORD BRETHREN SQUAD",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-judiciar",
+      "role": "leader",
+      "title": "CRUSADER SQUAD",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-judiciar",
+      "role": "leader",
+      "title": "DEATHWATCH VETERANS",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-judiciar",
+      "role": "leader",
+      "title": "DECIMUS KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-judiciar",
+      "role": "leader",
+      "title": "FORTIS KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-judiciar",
+      "role": "leader",
+      "title": "SWORD BRETHREN SQUAD",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-librarian-in-phobos-armour",
+      "role": "leader",
+      "title": "SPECTRUS KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-librarian-in-terminator-armour",
+      "role": "leader",
+      "title": "DEATHWATCH TERMINATOR SQUAD",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-librarian",
+      "role": "leader",
+      "title": "DEATHWATCH VETERANS",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-librarian",
+      "role": "leader",
+      "title": "DECIMUS KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-librarian",
+      "role": "leader",
+      "title": "FORTIS KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-techmarine",
+      "role": "leader",
+      "title": "CRUSADER SQUAD",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-techmarine",
+      "role": "leader",
+      "title": "DECIMUS KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-techmarine",
+      "role": "leader",
+      "title": "FORTIS KILL TEAM",
+      "disposition": "non-effective-external-datasheet"
+    },
+    {
+      "sourceId": "unit-techmarine",
+      "role": "leader",
+      "title": "SWORD BRETHREN SQUAD",
+      "disposition": "non-effective-external-datasheet"
+    }
+  ],
+  "passport": {
+    "schema": "army-book-passport/v1",
+    "edition": "11E",
+    "sources": {
+      "enrollment": "books/dark-angels/v2/sources/enrollment.json",
+      "effective": "books/dark-angels/v2/generated/effective.json",
+      "manifest": "books/dark-angels/sources/source-manifest.json",
+      "inputs": [
+        {
+          "role": "factionPack",
+          "path": "books/dark-angels/content/dark-angels-faction-pack.en.json"
+        },
+        {
+          "role": "codexDatasheets",
+          "path": "books/dark-angels/content/dark-angels-codex-datasheets.en.json"
+        },
+        {
+          "role": "relatedRules",
+          "path": "books/dark-angels/content/dark-angels-related-rules.en.json"
+        },
+        {
+          "role": "manifest",
+          "path": "books/dark-angels/sources/source-manifest.json"
+        },
+        {
+          "role": "codexParity",
+          "path": "books/dark-angels/content/dark-angels-codex-parity.en.json"
+        },
+        {
+          "role": "effectContracts",
+          "path": "books/dark-angels/sources/dark-angels-effect-contracts.v1.json"
+        },
+        {
+          "role": "currentMfmRelease",
+          "path": "mfm/current.json"
+        },
+        {
+          "role": "officialApplication",
+          "path": "books/dark-angels/v2/official-updates.json"
+        }
+      ]
+    },
+    "build": {
+      "steps": [
+        {
+          "book": "dark-angels",
+          "producer": "books/dark-angels/v2/build.py",
+          "args": [],
+          "runtime": "python",
+          "outputs": [
+            "books/dark-angels/v2/generated/base.json",
+            "books/dark-angels/v2/generated/effective.json",
+            "books/dark-angels/v2/generated/factual-census.json"
+          ]
+        },
+        {
+          "book": "dark-angels",
+          "producer": "books/dark-angels/v2/book-build.mjs",
+          "args": [],
+          "runtime": "node",
+          "outputs": [
+            "books/dark-angels/v2/generated/mixed-owner-book.json",
+            "books/dark-angels/v2/generated/mixed-owner-presentation.json",
+            "books/dark-angels/v2/generated/mixed-owner-points.json",
+            "books/dark-angels/v2/generated/mixed-owner-coverage.json"
+          ]
+        },
+        {
+          "book": "dark-angels",
+          "producer": "books/dark-angels/v2/mfm-build.mjs",
+          "args": [],
+          "runtime": "node",
+          "outputs": [
+            "books/dark-angels/v2/generated/native-mfm-book.json",
+            "books/dark-angels/v2/generated/mfm-presentation.json",
+            "books/dark-angels/v2/generated/mfm-coverage.json"
+          ]
+        },
+        {
+          "book": "dark-angels",
+          "producer": "books/dark-angels/v2/rule-contract-build.mjs",
+          "args": [],
+          "runtime": "node",
+          "outputs": [
+            "books/dark-angels/v2/generated/rule-contracts.json",
+            "books/dark-angels/v2/generated/roster-runtime.json"
+          ]
+        },
+        {
+          "book": "dark-angels",
+          "producer": "books/dark-angels/v2/gameplay-presentation-build.mjs",
+          "args": [],
+          "runtime": "node",
+          "outputs": [
+            "books/dark-angels/v2/generated/gameplay-presentation.json"
+          ]
+        },
+        {
+          "book": "dark-angels",
+          "producer": "books/dark-angels/v2/roster-import-build.mjs",
+          "args": [],
+          "runtime": "node",
+          "outputs": [
+            "books/dark-angels/v2/generated/roster-import.json"
+          ]
+        },
+        {
+          "book": "dark-angels",
+          "producer": "books/dark-angels/v2/app-build.mjs",
+          "args": [],
+          "runtime": "node",
+          "outputs": [
+            "books/dark-angels/v2/generated/app-presentation.json"
+          ]
+        }
+      ],
+      "postBuildSteps": [
+        {
+          "phase": "model-aliases",
+          "step": {
+            "book": "dark-angels",
+            "producer": "books/shared/tools/build-new-recruit-model-names.mjs",
+            "outputs": [
+              "books/dark-angels/v2/model-name-aliases.json"
+            ],
+            "args": [
+              "--book=dark-angels",
+              "--write"
+            ],
+            "runtime": "node"
+          }
+        }
+      ]
+    },
+    "qa": {
+      "script": "qa:da",
+      "onInputChange": {
+        "currentMfmRelease": "qa:mfm-current"
+      }
+    },
+    "mfm": {
+      "currentRelease": "mfm/current.json",
+      "bindingPath": "books/dark-angels/v2/mfm-bindings.json",
+      "scope": "dark-angels"
+    },
+    "runtime": {
+      "executionArtifact": "books/dark-angels/v2/generated/roster-runtime.json",
+      "conditionArtifact": "books/dark-angels/v2/generated/roster-import.json"
+    },
+    "canonical": {
+      "enhancementIdentity": {
+        "strategy": "source-id",
+        "builtInExact": true
+      }
+    },
+    "modelNames": {
+      "enabled": true,
+      "artifact": "books/dark-angels/v2/generated/roster-import.json",
+      "metadata": {
+        "mode": "embedded",
+        "path": null,
+        "exportName": null
+      },
+      "sourceDocument": "books/dark-angels/sources/bsdata-dark-angels-11e.json",
+      "joins": "books/dark-angels/v2/model-name-source-bindings.json"
+    },
+    "official": {
+      "input": "books/dark-angels/v2/official-updates.json",
+      "stage": "canonical-facts"
+    },
+    "inheritance": {
+      "owners": [
+        "space-marines"
+      ]
+    },
+    "publication": {
+      "manifest": "tools/pages-runtime-manifest.json"
+    },
+    "audit": {
+      "conditionSchemas": [
+        "books/dark-angels/v2/rule-contract-schema.mjs"
+      ],
+      "originalSchema": {
+        "mode": "state-factory",
+        "sourcePath": "books/dark-angels/v2/rule-contract-schema.mjs",
+        "auxiliaryPath": null,
+        "constantName": null
+      },
+      "fieldExports": [],
+      "dynamicPhysicalChoices": false
+    },
+    "update": {
+      "reportArtifact": "books/dark-angels/v2/generated/app-presentation.json",
+      "mfmBaseline": {
+        "strategy": "published-source-or-manifest",
+        "authority": "official-live-mfm"
+      },
+      "metadataPins": []
+    },
+    "keywords": {
+      "format": "profile-declarations"
+    }
+  }
+}

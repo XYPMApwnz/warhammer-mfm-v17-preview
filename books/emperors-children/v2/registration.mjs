@@ -1,0 +1,12 @@
+/** EC-owned configuration for the shared Unified V2 application. */
+export const registration=Object.freeze({
+  id:'emperors-children',title:'Emperor’s Children',
+  home:Object.freeze({shelf:Object.freeze({id:'chaos',title:'Chaos',subtitle:'Armies of Chaos',order:30}),
+    cover:new URL('../assets/emperors-children-cover-480.webp?wh-pwa=21ae2ae66d408265',import.meta.url).href,
+    coverAlt:'Emperor’s Children army book',accent:'#c586cf',label:'Interactive army book',order:30}),
+  assetBaseURL:new URL('./',import.meta.url).href,
+  styles:[new URL('./theme.css?wh-pwa=21ae2ae66d408265',import.meta.url).href],routeAliases:[],
+  async loadPayload(){const response=await fetch(new URL('./generated/app-presentation.json?wh-pwa=21ae2ae66d408265',import.meta.url));
+    if(!response.ok)throw new Error('EC V2 presentation unavailable');return response.json();},
+  async createRoster(options){return (await import('./roster-boot.mjs?wh-pwa=21ae2ae66d408265')).createBrowserRoster(options);}
+});

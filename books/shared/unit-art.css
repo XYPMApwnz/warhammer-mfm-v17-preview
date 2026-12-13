@@ -1,0 +1,29 @@
+.unit-card.has-unit-art .unit-header { position:relative; min-height:250px; padding-right:clamp(230px,29vw,360px); flex-direction:column; isolation:isolate; }
+.unit-card.has-unit-art .unit-header > :not(.unit-art) { position:relative; z-index:2; }
+.unit-card.has-unit-art .unit-status,
+.unit-card.has-unit-art .points { margin-left:0; }
+.unit-art { position:absolute; z-index:1; right:8px; bottom:-20px; width:clamp(220px,29vw,350px); height:270px; margin:0; overflow:visible; pointer-events:none; }
+.unit-art img { width:100%; height:100%; display:block; object-fit:contain; transform:translate(var(--unit-art-x),var(--unit-art-y)) scale(var(--unit-art-scale)); transform-origin:center bottom; filter:drop-shadow(0 16px 16px rgba(0,0,0,.5)); }
+.unit-card.has-unit-art-background .unit-header { position:relative; min-height:210px; flex-direction:column; overflow:hidden; isolation:isolate; }
+.unit-card.has-unit-art-background .unit-header > :not(.unit-art-background) { position:relative; z-index:2; }
+.unit-card.has-unit-art-background .unit-status,
+.unit-card.has-unit-art-background .points { margin-left:0; background:rgba(var(--book-panel-rgb, 16, 19, 19), .72); }
+.unit-art-background { position:absolute; z-index:0; inset:-46px -30px -44px 34%; margin:0; overflow:hidden; pointer-events:none; opacity:var(--unit-art-background-opacity); -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.78) 24%,#000 52%); mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.78) 24%,#000 52%); }
+.unit-art-background img { width:100%; height:100%; display:block; object-fit:contain; object-position:right center; transform:translate(var(--unit-art-background-x),var(--unit-art-background-y)) scale(var(--unit-art-background-scale)); filter:brightness(.58) saturate(.72) contrast(1.08); }
+
+@media(max-width:800px){
+  .unit-card.has-unit-art .unit-header{min-height:300px;padding-right:0;padding-bottom:190px}
+  .unit-art{right:50%;bottom:-14px;width:min(300px,88vw);height:205px;transform:translateX(50%)}
+  .unit-art img{transform:translate(var(--unit-art-phone-x),var(--unit-art-phone-y)) scale(var(--unit-art-phone-scale))}
+  .unit-card.has-unit-art-background .unit-header{min-height:190px}
+  .unit-art-background{inset:-30px -18px -26px 12%;opacity:var(--unit-art-background-phone-opacity);-webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.72) 30%,#000 60%);mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.72) 30%,#000 60%)}
+  .unit-art-background img{transform:translate(var(--unit-art-background-phone-x),var(--unit-art-background-phone-y)) scale(var(--unit-art-background-phone-scale))}
+}
+/* A roster card's figures are supporting art, not a second mobile hero row. */
+@media(max-width:760px){
+  .unit-card.ds-roster-card.has-unit-art .unit-header{min-height:0;padding:18px 36% 14px 16px}
+  .unit-card.ds-roster-card.has-unit-art .unit-art{right:6px;bottom:8px;width:33%;height:132px;transform:none}
+  .unit-card.ds-roster-card.has-unit-art-background .unit-header{min-height:0;padding:18px 16px 14px}
+  .unit-card.ds-roster-card .unit-header h3{font-size:clamp(28px,8vw,38px);line-height:1.06}
+  .unit-card.ds-roster-card .unit-header .ds-cost{min-width:0;width:fit-content;max-width:100%;margin-top:12px}
+}

@@ -1,0 +1,284 @@
+{
+  "schema": 1,
+  "id": "tyranids",
+  "title": "Tyranids",
+  "shortTitle": "Tyranids Rules",
+  "mark": "TYR",
+  "edition": "11E",
+  "factionKeyword": "TYRANIDS",
+  "armyRuleBindings": [
+    {
+      "id": "army-rule-shadow-in-the-warp",
+      "sourceId": "army-shadow-in-the-warp"
+    },
+    {
+      "id": "army-rule-synapse",
+      "sourceId": "army-synapse"
+    }
+  ],
+  "compactSharedAbilities": [
+    "Synapse",
+    "Shadow in the Warp",
+    "Anti",
+    "Assault",
+    "Blast",
+    "Deadly Demise",
+    "Deep Strike",
+    "Devastating Wounds",
+    "Extra Attacks",
+    "Feel No Pain",
+    "Firing Deck",
+    "Hazardous",
+    "Heavy",
+    "Ignores Cover",
+    "Indirect Fire",
+    "Lance",
+    "Leader",
+    "Lethal Hits",
+    "Lone Operative",
+    "Melta",
+    "Pistol",
+    "Precision",
+    "Psychic",
+    "Rapid Fire",
+    "Scouts",
+    "Stealth",
+    "Sustained Hits",
+    "Torrent",
+    "Twin-linked"
+  ],
+  "includeCoreStratagems": true,
+  "dedicatedMobile": true,
+  "sharedArmyBookApp": true,
+  "mobileRelatedRulesSource": false,
+  "rosterSupport": true,
+  "renderTransportRelations": [
+    "unit-tyrannocyte"
+  ],
+  "rosterCatalog": {
+    "inferCanonicalDetachmentRuleIds": true,
+    "dedupeLegacyEnhancementsByTitle": true,
+    "preserveStructuredFields": true,
+    "enforceCompositionConstraints": true,
+    "projectStatProfiles": true
+  },
+  "legacyRelatedRuleAttributes": false,
+  "assetVersions": {
+    "app": 11,
+    "armyBook": 20,
+    "rosterContext": 20,
+    "relatedRules": 18,
+    "ruleFacts": 5,
+    "rosterFilter": 7
+  },
+  "expected": {
+    "matchedDetachments": 10,
+    "factionPackDetachments": 4,
+    "legendsDatasheets": 0
+  },
+  "sources": {
+    "factionPack": "content/tyranids-faction-pack.en.json",
+    "codexDatasheets": "content/tyranids-codex-datasheets.en.json",
+    "codexWargear": "content/tyranids-codex-wargear.en.json",
+    "codexParity": "content/tyranids-codex-parity.en.json",
+    "points": "../../mfm/sources/v1.6/tyranids.json",
+    "relatedRules": "content/tyranids-related-rules.en.json",
+    "manifest": "sources/source-manifest.json",
+    "effectContracts": "sources/tyranids-effect-contracts.v1.json",
+    "mfmCurrentCapture": "../../mfm/sources/v1.6/tyranids.json",
+    "wargearOptionContracts": "sources/tyranids-wargear-option-contracts.v1.json"
+  },
+  "relatedRulesOwnership": {
+    "mode": "authoritative-runtime-source",
+    "path": "mobile/related-rules.inc"
+  },
+  "generatedOutputs": [],
+  "glossaryV2CompatibilityTerms": true,
+  "passport": {
+    "schema": "army-book-passport/v1",
+    "edition": "11E",
+    "sources": {
+      "enrollment": "books/tyranids/v2/sources/enrollment.json",
+      "effective": "books/tyranids/v2/generated/effective.json",
+      "manifest": "books/tyranids/sources/source-manifest.json",
+      "inputs": [
+        {
+          "role": "factionPack",
+          "path": "books/tyranids/content/tyranids-faction-pack.en.json"
+        },
+        {
+          "role": "codexDatasheets",
+          "path": "books/tyranids/content/tyranids-codex-datasheets.en.json"
+        },
+        {
+          "role": "codexWargear",
+          "path": "books/tyranids/content/tyranids-codex-wargear.en.json"
+        },
+        {
+          "role": "codexParity",
+          "path": "books/tyranids/content/tyranids-codex-parity.en.json"
+        },
+        {
+          "role": "currentMfmRelease",
+          "path": "mfm/current.json"
+        },
+        {
+          "role": "relatedRules",
+          "path": "books/tyranids/content/tyranids-related-rules.en.json"
+        },
+        {
+          "role": "manifest",
+          "path": "books/tyranids/sources/source-manifest.json"
+        },
+        {
+          "role": "effectContracts",
+          "path": "books/tyranids/sources/tyranids-effect-contracts.v1.json"
+        },
+        {
+          "role": "wargearOptionContracts",
+          "path": "books/tyranids/sources/tyranids-wargear-option-contracts.v1.json"
+        },
+        {
+          "role": "officialApplication",
+          "path": "books/tyranids/v2/official-updates.json"
+        }
+      ]
+    },
+    "build": {
+      "steps": [
+        {
+          "book": "tyranids",
+          "producer": "books/tyranids/v2/build.py",
+          "args": [],
+          "runtime": "python",
+          "outputs": [
+            "books/tyranids/v2/generated/base.json",
+            "books/tyranids/v2/generated/effective.json",
+            "books/tyranids/v2/generated/factual-census.json"
+          ]
+        },
+        {
+          "book": "tyranids",
+          "producer": "books/tyranids/v2/roster-import-build.mjs",
+          "args": [],
+          "runtime": "node",
+          "outputs": [
+            "books/tyranids/v2/generated/roster-import.json"
+          ]
+        },
+        {
+          "book": "tyranids",
+          "producer": "books/tyranids/v2/rule-contract-build.mjs",
+          "args": [],
+          "runtime": "node",
+          "outputs": [
+            "books/tyranids/v2/generated/rule-contracts.json"
+          ]
+        },
+        {
+          "book": "tyranids",
+          "producer": "books/tyranids/v2/app-build.mjs",
+          "args": [],
+          "runtime": "node",
+          "outputs": [
+            "books/tyranids/v2/generated/roster-runtime.json",
+            "books/tyranids/v2/generated/app-presentation.json"
+          ]
+        }
+      ],
+      "postBuildSteps": [
+        {
+          "phase": "model-aliases",
+          "step": {
+            "book": "tyranids",
+            "producer": "books/shared/tools/build-new-recruit-model-names.mjs",
+            "outputs": [
+              "books/tyranids/v2/model-name-aliases.json"
+            ],
+            "args": [
+              "--book=tyranids",
+              "--write"
+            ],
+            "runtime": "node"
+          }
+        }
+      ]
+    },
+    "qa": {
+      "script": "qa:tyranids",
+      "onInputChange": {
+        "currentMfmRelease": "qa:mfm-current"
+      }
+    },
+    "mfm": {
+      "currentRelease": "mfm/current.json",
+      "bindingPath": "books/tyranids/v2/mfm-bindings.json",
+      "scope": "tyranids"
+    },
+    "runtime": {
+      "executionArtifact": "books/tyranids/v2/generated/roster-runtime.json",
+      "conditionArtifact": "books/tyranids/v2/generated/roster-runtime.json"
+    },
+    "canonical": {
+      "enhancementIdentity": {
+        "strategy": "owner-record",
+        "builtInExact": false
+      }
+    },
+    "modelNames": {
+      "enabled": true,
+      "artifact": "books/tyranids/v2/generated/roster-import.json",
+      "metadata": {
+        "mode": "embedded",
+        "path": null,
+        "exportName": null
+      },
+      "sourceDocument": "books/tyranids/sources/bsdata-tyranids-11e.json",
+      "joins": "books/tyranids/v2/model-name-source-bindings.json"
+    },
+    "official": {
+      "input": "books/tyranids/v2/official-updates.json",
+      "stage": "canonical-facts"
+    },
+    "inheritance": {
+      "owners": []
+    },
+    "publication": {
+      "manifest": "tools/pages-runtime-manifest.json"
+    },
+    "audit": {
+      "conditionSchemas": [
+        "books/tyranids/v2/roster-source-choices.mjs"
+      ],
+      "originalSchema": {
+        "mode": "source-choice",
+        "sourcePath": "books/tyranids/v2/roster-source-choices.mjs",
+        "auxiliaryPath": null,
+        "constantName": "trygonChoiceField"
+      },
+      "fieldExports": [],
+      "dynamicPhysicalChoices": false
+    },
+    "update": {
+      "reportArtifact": "books/tyranids/v2/generated/app-presentation.json",
+      "mfmBaseline": {
+        "strategy": "published-source-or-manifest",
+        "authority": "official-live-mfm"
+      },
+      "metadataPins": [
+        {
+          "inputRole": "currentMfmRelease",
+          "afterProducer": "books/tyranids/v2/build.py",
+          "factualArtifact": "books/tyranids/v2/generated/effective.json",
+          "reviewArtifact": "books/tyranids/v2/text-rule-review.json",
+          "reviewField": "factualFingerprint",
+          "metadataField": "mfmBoundary.sourceVersion",
+          "hashEncoding": "sha256-json-lower"
+        }
+      ]
+    },
+    "keywords": {
+      "format": "profile-groups"
+    }
+  }
+}

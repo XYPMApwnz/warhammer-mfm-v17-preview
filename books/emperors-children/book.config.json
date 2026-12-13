@@ -1,0 +1,356 @@
+{
+  "schema": 1,
+  "id": "emperors-children",
+  "title": "Emperor's Children",
+  "shortTitle": "Emperor's Children Rules",
+  "edition": "11E",
+  "factionKeyword": "EMPEROR'S CHILDREN",
+  "coverImage": "assets/emperors-children-cover-800.webp",
+  "entryCoverImage": "assets/emperors-children-cover-480.webp",
+  "armyRuleBindings": [
+    {
+      "id": "army-rule-thrill-seekers",
+      "sourceId": "army-rule-thrill-seekers"
+    },
+    {
+      "id": "army-rule-pact-of-excess",
+      "sourceId": "army-rule-pact-of-excess"
+    }
+  ],
+  "includeCoreStratagems": true,
+  "rosterSupport": true,
+  "pointEnhancementAliases": {
+    "elegant-brutes|frenzied-ferocity": "enhancement-frenzied-ferocity-upgrade",
+    "spectacle-of-slaughter|beguiling-grotesquerie": "enhancement-beguiling-grotesquerie-upgrade"
+  },
+  "enhancementOwnerAliases": {
+    "elegant-brutes|cacophonic-accompaniment": "enhancement-cacophonic-accompaniment",
+    "elegant-brutes|frenzied-ferocity": "enhancement-frenzied-ferocity",
+    "frenzied-host|euphoric-crown": "enhancement-euphoric-crown",
+    "frenzied-host|howling-plate": "enhancement-howling-plate",
+    "spectacle-of-slaughter|eager-patrons": "enhancement-eager-patrons",
+    "spectacle-of-slaughter|beguiling-grotesquerie": "enhancement-beguiling-grotesquerie",
+    "court-of-the-phoenician|tears-of-the-phoenix": "enhancement-tears-of-the-phoenix",
+    "court-of-the-phoenician|exalted-patron": "enhancement-exalted-patron",
+    "court-of-the-phoenician|soulstain-made-manifest": "enhancement-soulstain-made-manifest",
+    "court-of-the-phoenician|spiritsliver": "enhancement-spiritsliver"
+  },
+  "rosterCatalog": {
+    "inferCanonicalDetachmentRuleIds": true,
+    "inferExactWargearAbilitySelections": true,
+    "exactEnhancementIds": true,
+    "enforceCompositionConstraints": true,
+    "projectStatProfiles": true,
+    "preserveMultipartStatProfiles": true
+  },
+  "customApp": true,
+  "dedicatedMobile": true,
+  "sharedArmyBookApp": true,
+  "mobileRelatedRulesSource": false,
+  "legacyRelatedRuleAttributes": false,
+  "assetVersions": {
+    "app": 8,
+    "armyBook": 20,
+    "rosterContext": 20,
+    "relatedRules": 18,
+    "ruleFacts": 5,
+    "book": 4,
+    "tokens": 2,
+    "rosterFilter": 6,
+    "rosterData": 1
+  },
+  "expected": {
+    "matchedDetachments": 10,
+    "factionPackDetachments": 4,
+    "legendsDatasheets": 0
+  },
+  "sources": {
+    "factionPack": "content/emperors-children-faction-pack.en.json",
+    "codexParity": "content/emperors-children-codex-parity.en.json",
+    "codexDatasheets": "content/emperors-children-codex-datasheets.en.json",
+    "codexWargear": "content/emperors-children-codex-wargear.en.json",
+    "relatedRules": "content/emperors-children-related-rules.en.json",
+    "enhancementOwners": "sources/enhancement-owner-matrix.json",
+    "officialMfm": "../../mfm/sources/v1.6/emperors-children.json",
+    "manifest": "sources/source-manifest.json",
+    "effectContracts": "sources/emperors-children-effect-contracts.v1.json",
+    "wargearOptionContracts": "sources/emperors-children-wargear-option-contracts.v1.json",
+    "mfmCurrentCapture": "../../mfm/sources/v1.6/emperors-children.json",
+    "wahaCurrentCorpus": "sources/waha-11e-current-2026-09-28/corpus.json"
+  },
+  "compactSharedAbilities": [
+    "Anti",
+    "Blast",
+    "Damaged",
+    "Damaged: 1-5 wounds remaining",
+    "Damaged: 1-6 Wounds Remaining",
+    "Deadly Demise",
+    "Deadly Demise D3",
+    "Deadly Demise D6",
+    "Deep Strike",
+    "Devastating Wounds",
+    "Extra Attacks",
+    "Feel No Pain",
+    "Feel No Pain 5+",
+    "Fights First",
+    "Firing Deck",
+    "Firing Deck 2",
+    "Hazardous",
+    "Hover",
+    "Ignores Cover",
+    "Infiltrators",
+    "Lance",
+    "Leader",
+    "Lone Operative",
+    "Melta",
+    "Pistol",
+    "Pact of Excess",
+    "Precision",
+    "Psychic",
+    "Rapid Fire",
+    "Scouts",
+    "Scouts 6\"",
+    "Supreme Commander",
+    "Sustained Hits",
+    "Thrill Seekers",
+    "Torrent",
+    "Twin-linked"
+  ],
+  "relatedRulesOwnership": {
+    "mode": "authoritative-runtime-source",
+    "path": "mobile/related-rules.inc"
+  },
+  "generatedOutputs": [
+    {
+      "class": "DERIVED_SOURCE_PROJECTION",
+      "producer": "books/emperors-children/tools/build-bsdata-enhancement-index.mjs",
+      "paths": [
+        "sources/bsdata-enhancement-index.json"
+      ],
+      "required": true,
+      "tracked": true,
+      "lifecycle": "EXPLICIT_SOURCE_UPDATE_OUTPUT"
+    }
+  ],
+  "glossaryV2CompatibilityTerms": true,
+  "passport": {
+    "schema": "army-book-passport/v1",
+    "edition": "11E",
+    "sources": {
+      "enrollment": "books/emperors-children/v2/sources/enrollment.json",
+      "effective": "books/emperors-children/v2/generated/effective.json",
+      "manifest": "books/emperors-children/sources/source-manifest.json",
+      "inputs": [
+        {
+          "role": "factionPack",
+          "path": "books/emperors-children/content/emperors-children-faction-pack.en.json"
+        },
+        {
+          "role": "codexParity",
+          "path": "books/emperors-children/content/emperors-children-codex-parity.en.json"
+        },
+        {
+          "role": "codexDatasheets",
+          "path": "books/emperors-children/content/emperors-children-codex-datasheets.en.json"
+        },
+        {
+          "role": "codexWargear",
+          "path": "books/emperors-children/content/emperors-children-codex-wargear.en.json"
+        },
+        {
+          "role": "relatedRules",
+          "path": "books/emperors-children/content/emperors-children-related-rules.en.json"
+        },
+        {
+          "role": "enhancementOwners",
+          "path": "books/emperors-children/sources/enhancement-owner-matrix.json"
+        },
+        {
+          "role": "currentMfmRelease",
+          "path": "mfm/current.json"
+        },
+        {
+          "role": "manifest",
+          "path": "books/emperors-children/sources/source-manifest.json"
+        },
+        {
+          "role": "effectContracts",
+          "path": "books/emperors-children/sources/emperors-children-effect-contracts.v1.json"
+        },
+        {
+          "role": "wargearOptionContracts",
+          "path": "books/emperors-children/sources/emperors-children-wargear-option-contracts.v1.json"
+        },
+        {
+          "role": "wahaCurrentCorpus",
+          "path": "books/emperors-children/sources/waha-11e-current-2026-09-28/corpus.json"
+        },
+        {
+          "role": "officialApplication",
+          "path": "books/emperors-children/v2/official-updates.json"
+        }
+      ]
+    },
+    "build": {
+      "steps": [
+        {
+          "book": "emperors-children",
+          "producer": "books/emperors-children/v2/build.py",
+          "args": [],
+          "runtime": "python",
+          "outputs": [
+            "books/emperors-children/v2/generated/base.json",
+            "books/emperors-children/v2/generated/effective.json",
+            "books/emperors-children/v2/generated/factual-census.json"
+          ]
+        },
+        {
+          "book": "emperors-children",
+          "producer": "books/emperors-children/v2/rule-contract-build.mjs",
+          "args": [],
+          "runtime": "node",
+          "outputs": [
+            "books/emperors-children/v2/generated/rule-contracts.json"
+          ]
+        },
+        {
+          "book": "emperors-children",
+          "producer": "books/emperors-children/v2/roster-import-build.mjs",
+          "args": [],
+          "runtime": "node",
+          "outputs": [
+            "books/emperors-children/v2/generated/roster-import.json"
+          ]
+        },
+        {
+          "book": "emperors-children",
+          "producer": "books/emperors-children/v2/roster-attachment-build.mjs",
+          "args": [],
+          "runtime": "node",
+          "outputs": [
+            "books/emperors-children/v2/generated/roster-attachments.json"
+          ]
+        },
+        {
+          "book": "emperors-children",
+          "producer": "books/emperors-children/v2/app-build.mjs",
+          "args": [],
+          "runtime": "node",
+          "outputs": [
+            "books/emperors-children/v2/generated/app-presentation.json"
+          ]
+        }
+      ],
+      "postBuildSteps": [
+        {
+          "phase": "model-aliases",
+          "step": {
+            "book": "emperors-children",
+            "producer": "books/shared/tools/build-new-recruit-model-names.mjs",
+            "outputs": [
+              "books/emperors-children/v2/model-name-aliases.json"
+            ],
+            "args": [
+              "--book=emperors-children",
+              "--write"
+            ],
+            "runtime": "node"
+          }
+        }
+      ]
+    },
+    "qa": {
+      "script": "qa:ec",
+      "onInputChange": {
+        "currentMfmRelease": "qa:mfm-current"
+      }
+    },
+    "mfm": {
+      "currentRelease": "mfm/current.json",
+      "bindingPath": "books/emperors-children/v2/mfm-bindings.json",
+      "scope": "emperors-children"
+    },
+    "runtime": {
+      "executionArtifact": "books/emperors-children/v2/generated/roster-attachments.json",
+      "conditionArtifact": "books/emperors-children/v2/generated/roster-attachments.json"
+    },
+    "canonical": {
+      "enhancementIdentity": {
+        "strategy": "owner-record",
+        "builtInExact": false
+      }
+    },
+    "modelNames": {
+      "enabled": true,
+      "artifact": "books/emperors-children/v2/generated/roster-import.json",
+      "metadata": {
+        "mode": "embedded",
+        "path": null,
+        "exportName": null
+      },
+      "sourceDocument": "books/emperors-children/sources/bsdata-emperors-children-11e.json",
+      "joins": "books/emperors-children/v2/model-name-source-bindings.json"
+    },
+    "official": {
+      "input": "books/emperors-children/v2/official-updates.json",
+      "stage": "canonical-facts"
+    },
+    "inheritance": {
+      "owners": []
+    },
+    "publication": {
+      "manifest": "tools/pages-runtime-manifest.json"
+    },
+    "audit": {
+      "conditionSchemas": [
+        "books/emperors-children/v2/rule-contract-schema.mjs",
+        "books/emperors-children/v2/rule-contract-permission-declarations.mjs"
+      ],
+      "originalSchema": {
+        "mode": "upgrade-and-events",
+        "sourcePath": "books/emperors-children/v2/rule-contract-schema.mjs",
+        "auxiliaryPath": "books/emperors-children/v2/rule-contract-permission-declarations.mjs",
+        "constantName": "bladeId"
+      },
+      "fieldExports": [
+        {
+          "path": "books/emperors-children/v2/rule-contract-schema.mjs",
+          "exportName": "finalStateFields",
+          "anchor": "export const finalStateFields"
+        },
+        {
+          "path": "books/emperors-children/v2/rule-contract-schema.mjs",
+          "exportName": "formationStateFields",
+          "anchor": "export const formationStateFields"
+        },
+        {
+          "path": "books/emperors-children/v2/rule-contract-permission-declarations.mjs",
+          "exportName": "permissionStateFields",
+          "anchor": "export const permissionStateFields"
+        }
+      ],
+      "dynamicPhysicalChoices": false
+    },
+    "update": {
+      "reportArtifact": "books/emperors-children/v2/generated/app-presentation.json",
+      "mfmBaseline": {
+        "strategy": "published-source-or-manifest",
+        "authority": "official-live-mfm"
+      },
+      "metadataPins": [
+        {
+          "inputRole": "currentMfmRelease",
+          "afterProducer": "books/emperors-children/v2/build.py",
+          "factualArtifact": "books/emperors-children/v2/generated/effective.json",
+          "reviewArtifact": "books/emperors-children/v2/text-rule-review.json",
+          "reviewField": "factualFingerprint",
+          "metadataField": "mfmBoundary.sourceVersion",
+          "hashEncoding": "sha256-json-lower"
+        }
+      ]
+    },
+    "keywords": {
+      "format": "flat"
+    }
+  }
+}
