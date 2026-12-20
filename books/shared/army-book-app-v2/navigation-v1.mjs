@@ -1,9 +1,9 @@
-import {keywordField} from '../keyword-values.mjs?wh-pwa=21ae2ae66d408265';
+import {keywordField} from '../keyword-values.mjs?wh-pwa=265e9f9d08f16e29';
 /** V2 identity/DOM adapter for the actual V1 Contents interaction core. */
-import {NavigationController} from './navigation-v1-controller.mjs?wh-pwa=21ae2ae66d408265';
-import {Highlighter} from './navigation-v1-targets.mjs?wh-pwa=21ae2ae66d408265';
-import {getSourceContext} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
-import {coreStratagemCards} from './roster-labels.mjs?wh-pwa=21ae2ae66d408265';
+import {NavigationController} from './navigation-v1-controller.mjs?wh-pwa=265e9f9d08f16e29';
+import {Highlighter} from './navigation-v1-targets.mjs?wh-pwa=265e9f9d08f16e29';
+import {getSourceContext} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
+import {coreStratagemCards} from './roster-labels.mjs?wh-pwa=265e9f9d08f16e29';
 
 const categories=[['EPIC HERO','Epic Heroes'],['CHARACTER','Characters'],['BATTLELINE','Battleline'],
   ['DEDICATED TRANSPORT','Dedicated Transports'],['FORTIFICATION','Fortifications'],['INFANTRY','Infantry'],

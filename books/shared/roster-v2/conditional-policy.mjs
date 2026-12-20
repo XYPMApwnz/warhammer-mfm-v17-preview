@@ -1,10 +1,10 @@
-import {keywordField,requiredKeywordField} from '../keyword-values.mjs?wh-pwa=21ae2ae66d408265';
+import {keywordField,requiredKeywordField} from '../keyword-values.mjs?wh-pwa=265e9f9d08f16e29';
 /** Opt-in conditional rule policies. These describe permissions/defences;
  * they never resolve a roll, select a battle target or mutate characteristics. */
-import {predicateContext,withRosterDetachments} from './context.mjs?wh-pwa=21ae2ae66d408265';
-import {createRuleContractSchema,predicateTypes} from '../rule-contract-v2/schema.mjs?wh-pwa=21ae2ae66d408265';
-import {resolveRecipient,presentationRecipientLinks} from '../rule-contract-v2/recipients.mjs?wh-pwa=21ae2ae66d408265';
-import {getRecordedSourceIdentity,sameSourceEvidence,copySourceEvidence,sourceDeclarationView} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {predicateContext,withRosterDetachments} from './context.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRuleContractSchema,predicateTypes} from '../rule-contract-v2/schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {resolveRecipient,presentationRecipientLinks} from '../rule-contract-v2/recipients.mjs?wh-pwa=265e9f9d08f16e29';
+import {getRecordedSourceIdentity,sameSourceEvidence,copySourceEvidence,sourceDeclarationView} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 const clone=structuredClone;
 const equal=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 const requireValue=(value,message)=>{if(!value)throw new TypeError(message);};

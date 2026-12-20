@@ -1,7 +1,7 @@
-import {compileOwnedBookRecipients,validateBookRecipients} from './recipients.mjs?wh-pwa=21ae2ae66d408265';
-import {producerDetachmentTextDeclaration} from '../roster-v2/conditional-policy.mjs?wh-pwa=21ae2ae66d408265';
-import {compileOwnedBookConditions} from './conditions-build.mjs?wh-pwa=21ae2ae66d408265';
-import {compileOwnedBookSourceRefs,sourceDeclarationView,ownedSourceDeclarationView,registerBookSources} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {compileOwnedBookRecipients,validateBookRecipients} from './recipients.mjs?wh-pwa=265e9f9d08f16e29';
+import {producerDetachmentTextDeclaration} from '../roster-v2/conditional-policy.mjs?wh-pwa=265e9f9d08f16e29';
+import {compileOwnedBookConditions} from './conditions-build.mjs?wh-pwa=265e9f9d08f16e29';
+import {compileOwnedBookSourceRefs,sourceDeclarationView,ownedSourceDeclarationView,registerBookSources} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 
 /** Finalize fully lowered producer output. Preserve contract object identity:
  * producer coverage artifacts may already hold references to those contracts.

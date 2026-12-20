@@ -1,7 +1,7 @@
-import {sourceSnapshot} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
-import {enhancementTextParts} from './cosmetics.mjs?wh-pwa=21ae2ae66d408265';
+import {sourceSnapshot} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
+import {enhancementTextParts} from './cosmetics.mjs?wh-pwa=265e9f9d08f16e29';
 /** Actual V1 book templates adapted to canonical V2 fields. Presentation only. */
-import {hasSourceTableLayout, renderSourceTable,inlineTableField} from './source-table.mjs?wh-pwa=21ae2ae66d408265';
+import {hasSourceTableLayout, renderSourceTable,inlineTableField} from './source-table.mjs?wh-pwa=265e9f9d08f16e29';
 const bookKinds = new Set(['BOOK_USAGE_RULES','BOOK_USAGE','ARMY_RULE','ARMY_RULE_COMPONENT',
   'DETACHMENT','DETACHMENT_RULE','ENHANCEMENT','STRATAGEM','SOURCE_ERRATUM','SOURCE_UPDATE_REFERENCE']);
 const layoutPath=field=>field.presentationPath??field.source?.path;

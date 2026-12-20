@@ -3,7 +3,7 @@
  * Only construction, V2 identity/mount/history and DOM target resolution are adapted.
  * Accordion, viewport/focus, geometry/scroll ownership, cancellation and settlement
  * algorithms are retained. No V1 factual or roster projection is imported. */
-import {createLifecycle} from './lifecycle.mjs?wh-pwa=21ae2ae66d408265';
+import {createLifecycle} from './lifecycle.mjs?wh-pwa=265e9f9d08f16e29';
 
 export class NavigationController{
     constructor(adapter){

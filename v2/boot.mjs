@@ -1,6 +1,6 @@
-import {createBookRegistry} from '../books/shared/application-v2/registry.mjs?wh-pwa=21ae2ae66d408265';
-import {createApplication} from '../books/shared/application-v2/runtime.mjs?wh-pwa=21ae2ae66d408265';
-import {armyBooks} from './army-books.mjs?wh-pwa=21ae2ae66d408265';
+import {createBookRegistry} from '../books/shared/application-v2/registry.mjs?wh-pwa=265e9f9d08f16e29';
+import {createApplication} from '../books/shared/application-v2/runtime.mjs?wh-pwa=265e9f9d08f16e29';
+import {armyBooks} from './army-books.mjs?wh-pwa=265e9f9d08f16e29';
 
 export const registry=createBookRegistry(armyBooks);
 const application=createApplication(document,{registry,entryURL:new URL('./app.html',import.meta.url).href});

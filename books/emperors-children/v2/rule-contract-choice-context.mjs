@@ -1,6 +1,6 @@
 /** Source-owned choice identity and diagnostics; physical computation is shared. */
-import {createRosterConditionBinding} from '../../shared/roster-v2/condition-binding.mjs?wh-pwa=21ae2ae66d408265';
-import {bladeId} from './rule-contract-schema.mjs?wh-pwa=21ae2ae66d408265';
+import {createRosterConditionBinding} from '../../shared/roster-v2/condition-binding.mjs?wh-pwa=265e9f9d08f16e29';
+import {bladeId} from './rule-contract-schema.mjs?wh-pwa=265e9f9d08f16e29';
 
 export function weaponChoiceInputs(){
  return [{key:'selectedUpgrade',

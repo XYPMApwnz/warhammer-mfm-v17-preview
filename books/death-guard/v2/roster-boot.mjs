@@ -1,13 +1,13 @@
-import {loadImportHeaderContext} from '../../shared/roster-v2/import.mjs?wh-pwa=21ae2ae66d408265';
-import {createRosterRuntime,createRosterService,rejectRosterImport} from '../../shared/roster-v2/runtime.mjs?wh-pwa=21ae2ae66d408265';
-import {createRosterConditionBinding} from '../../shared/roster-v2/condition-binding.mjs?wh-pwa=21ae2ae66d408265';
-import {evaluatePredicate,evaluateRole,validatePredicate,publicResult} from './rule-contract-schema.mjs?wh-pwa=21ae2ae66d408265';
-import {parse} from '../../shared/roster-v2/parser.mjs?wh-pwa=21ae2ae66d408265';
-import {importNewRecruit} from '../../shared/roster-v2/import.mjs?wh-pwa=21ae2ae66d408265';
-import {buildImportBindings} from './roster-import-bindings.mjs?wh-pwa=21ae2ae66d408265';
-import {validateRoster} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
-import {inspectInstrumentSelections} from './instrument-selections.mjs?wh-pwa=21ae2ae66d408265';
-import {createExportFactionCheck,exportFactionError} from '../../shared/roster-v2/export-faction.mjs?wh-pwa=21ae2ae66d408265';
+import {loadImportHeaderContext} from '../../shared/roster-v2/import.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRosterRuntime,createRosterService,rejectRosterImport} from '../../shared/roster-v2/runtime.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRosterConditionBinding} from '../../shared/roster-v2/condition-binding.mjs?wh-pwa=265e9f9d08f16e29';
+import {evaluatePredicate,evaluateRole,validatePredicate,publicResult} from './rule-contract-schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {parse} from '../../shared/roster-v2/parser.mjs?wh-pwa=265e9f9d08f16e29';
+import {importNewRecruit} from '../../shared/roster-v2/import.mjs?wh-pwa=265e9f9d08f16e29';
+import {buildImportBindings} from './roster-import-bindings.mjs?wh-pwa=265e9f9d08f16e29';
+import {validateRoster} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
+import {inspectInstrumentSelections} from './instrument-selections.mjs?wh-pwa=265e9f9d08f16e29';
+import {createExportFactionCheck,exportFactionError} from '../../shared/roster-v2/export-faction.mjs?wh-pwa=265e9f9d08f16e29';
 
 /** Book title and the owner-provided New Recruit catalogue name. No DG BSData
  * catalogue snapshot is enrolled; the accepted owner export records this label. */
@@ -42,7 +42,7 @@ export function createDGRosterRuntime(book) {
 }
 
 export async function createBrowserRoster({fetch:read=globalThis.fetch,presentation}={}) {
-  const response=await read(new URL('./generated/rule-contract-effective.json?wh-pwa=21ae2ae66d408265',import.meta.url));
+  const response=await read(new URL('./generated/rule-contract-effective.json?wh-pwa=265e9f9d08f16e29',import.meta.url));
   if(!response.ok)throw new Error('Canonical Rule Contract snapshot unavailable');
   return createDGRosterRuntime(await loadImportHeaderContext(await response.json(),import.meta.url,read,presentation));
 }

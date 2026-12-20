@@ -1,8 +1,8 @@
-import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=21ae2ae66d408265';
-import {rosterUnitNames,coreStratagemCards} from './roster-labels.mjs?wh-pwa=21ae2ae66d408265';
+import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=265e9f9d08f16e29';
+import {rosterUnitNames,coreStratagemCards} from './roster-labels.mjs?wh-pwa=265e9f9d08f16e29';
 /** Disposable presentation views. Roster services own eligibility and effects. */
-import {getRecordedSourceIdentity,sameSourceEvidence,sourceSnapshot} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
-import {createSelectedSourceFieldPredicate} from '../roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
+import {getRecordedSourceIdentity,sameSourceEvidence,sourceSnapshot} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
+import {createSelectedSourceFieldPredicate} from '../roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
 const clone = value => structuredClone(value);
 const assert = (value, message) => { if (!value) throw new TypeError(message); };
 export const instanceRoute = id => `roster-unit/${encodeURIComponent(id)}`;

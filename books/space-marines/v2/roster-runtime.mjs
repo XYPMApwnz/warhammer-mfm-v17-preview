@@ -1,11 +1,11 @@
-import {cloneSourceBook} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {cloneSourceBook} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 /** Browser-native book bindings around the existing physical roster/runtime.
  * Source readers and MFM producers remain outside the runtime dependency graph.
  */
-import {createRosterRuntime} from '../../shared/roster-v2/runtime.mjs?wh-pwa=21ae2ae66d408265';
-import {changeAttachment} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
-import {buildAttachmentFeasibility} from '../../shared/roster-v2/compatibility-feasibility.mjs?wh-pwa=21ae2ae66d408265';
-import {createSpaceMarinesRuleSchema} from './rule-contract-schema.mjs?wh-pwa=21ae2ae66d408265';
+import {createRosterRuntime} from '../../shared/roster-v2/runtime.mjs?wh-pwa=265e9f9d08f16e29';
+import {changeAttachment} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
+import {buildAttachmentFeasibility} from '../../shared/roster-v2/compatibility-feasibility.mjs?wh-pwa=265e9f9d08f16e29';
+import {createSpaceMarinesRuleSchema} from './rule-contract-schema.mjs?wh-pwa=265e9f9d08f16e29';
 
 const clone=structuredClone;
 const requireValue=(value,message)=>{if(!value)throw new TypeError(message);};

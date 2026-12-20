@@ -1,7 +1,7 @@
-import {formRoster,selections} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
-import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=21ae2ae66d408265';
-import {createRosterConditionBinding} from '../../shared/roster-v2/condition-binding.mjs?wh-pwa=21ae2ae66d408265';
-import {getRecordedSourceIdentity,sameSourceEvidence,copySourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {formRoster,selections} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRosterConditionBinding} from '../../shared/roster-v2/condition-binding.mjs?wh-pwa=265e9f9d08f16e29';
+import {getRecordedSourceIdentity,sameSourceEvidence,copySourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 
 export const surpriseRuleId='detachment-subterranean-assault:rule';
 export const trygonCharacterOptionId=surpriseRuleId+'::choice::trygon-character';

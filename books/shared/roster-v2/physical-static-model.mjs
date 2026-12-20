@@ -1,5 +1,5 @@
-import {resolveExecutionEffect,physicalModelGroup} from './recipient-execution.mjs?wh-pwa=21ae2ae66d408265';
-import {sourceSnapshot,copySourceEvidence,getRecordedSourceIdentity} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {resolveExecutionEffect,physicalModelGroup} from './recipient-execution.mjs?wh-pwa=265e9f9d08f16e29';
+import {sourceSnapshot,copySourceEvidence,getRecordedSourceIdentity} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 
 const requireSource=(ok,message)=>{if(!ok)throw new TypeError('Physical static MODEL binding: '+message);};
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);

@@ -1,5 +1,5 @@
 /** Focused views of existing canonical fields. No rule/effect ownership is inferred. */
-import {inlineTableField,renderReferenceWeapon} from './source-table.mjs?wh-pwa=21ae2ae66d408265';
+import {inlineTableField,renderReferenceWeapon} from './source-table.mjs?wh-pwa=265e9f9d08f16e29';
 export const rulePopupKinds = new Set(['ABILITY','WARGEAR_ABILITY','DATASHEET_SECTION','SUPPLEMENTAL_DATASHEET_RULE','WARGEAR_OPTION','EQUIPMENT_RULE']);
 const pathOf=field=>field.presentationPath??field.source?.path;
 const prefix=text=>{const colon=text.indexOf(':');return colon>0&&colon<160?text.slice(0,colon):null;};

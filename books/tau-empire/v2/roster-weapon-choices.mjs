@@ -1,9 +1,9 @@
-import {epicHeroUnitIds} from '../../shared/roster-v2/compatibility-context.mjs?wh-pwa=21ae2ae66d408265';
+import {epicHeroUnitIds} from '../../shared/roster-v2/compatibility-context.mjs?wh-pwa=265e9f9d08f16e29';
 /** T'au-owned decisions over existing physical selections; no weapon IDs or
  * infantry instances are invented to split aggregate inventory. */
-import {formRoster,selections} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
-import {pendingPhysicalBindings} from './rule-contract-declarations.mjs?wh-pwa=21ae2ae66d408265';
-import {getRecordedSourceIdentity,sameSourceEvidence,sourceSnapshot,copySourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {formRoster,selections} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
+import {pendingPhysicalBindings} from './rule-contract-declarations.mjs?wh-pwa=265e9f9d08f16e29';
+import {getRecordedSourceIdentity,sameSourceEvidence,sourceSnapshot,copySourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 
 const clone=structuredClone,assert=(ok,message)=>{if(!ok)throw new TypeError(message);};
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);

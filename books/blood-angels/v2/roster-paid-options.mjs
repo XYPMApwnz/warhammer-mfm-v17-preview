@@ -1,4 +1,4 @@
-import {sourceSnapshot,copySourceEvidence,mergeSourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {sourceSnapshot,copySourceEvidence,mergeSourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 /** Browser-native projection of source-verified book-owned bindings. The producer owns proof checks and the central MFM owns prices. */
 const clone=structuredClone;
 const assert={equal:(a,b,message)=>{if(a!==b)throw new TypeError(message||"Wrong physical book");},ok:(value,message)=>{if(!value)throw new TypeError(message);}};

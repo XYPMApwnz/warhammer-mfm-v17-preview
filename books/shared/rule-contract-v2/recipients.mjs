@@ -1,8 +1,8 @@
 /** Lossless producer translation of declared recipient addresses.
  * This module never interprets source prose or selects physical roster units.
  */
-import {ownedConditionDeclarationView} from './conditions-build.mjs?wh-pwa=21ae2ae66d408265';
-import {sourceDeclarationView} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {ownedConditionDeclarationView} from './conditions-build.mjs?wh-pwa=265e9f9d08f16e29';
+import {sourceDeclarationView} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 const clone=structuredClone;
 const own=(value,key)=>Object.hasOwn(value,key);
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);

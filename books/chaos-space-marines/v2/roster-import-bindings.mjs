@@ -1,4 +1,4 @@
-import {appendModelNameAliases} from '../../shared/roster-v2/model-name-aliases.mjs?wh-pwa=21ae2ae66d408265';
+import {appendModelNameAliases} from '../../shared/roster-v2/model-name-aliases.mjs?wh-pwa=265e9f9d08f16e29';
 /** Book-owned import vocabulary. Every target is an existing V2 canonical
  * identity; labels are accepted only at the text-import boundary. These
  * bindings neither select missing equipment nor execute an option's effect. */

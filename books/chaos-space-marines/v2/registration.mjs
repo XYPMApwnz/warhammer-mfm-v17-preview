@@ -2,12 +2,12 @@
 export const registration=Object.freeze({
   id:'chaos-space-marines',title:'Chaos Space Marines',
   home:{shelf:{id:'chaos',title:'Chaos',subtitle:'Armies of Chaos',order:30},
-    cover:new URL('../assets/chaos-space-marines-cover-480.webp?wh-pwa=21ae2ae66d408265',import.meta.url).href,
+    cover:new URL('../assets/chaos-space-marines-cover-480.webp?wh-pwa=265e9f9d08f16e29',import.meta.url).href,
     coverAlt:'Chaos Space Marines army book',accent:'#a27e39',label:'Interactive army book',order:20},
   assetBaseURL:new URL('./',import.meta.url).href,
-  styles:[new URL('./theme.css?wh-pwa=21ae2ae66d408265',import.meta.url).href],
+  styles:[new URL('./theme.css?wh-pwa=265e9f9d08f16e29',import.meta.url).href],
   routeAliases:[],
-  async loadPayload(){const response=await fetch(new URL('./generated/app-presentation.json?wh-pwa=21ae2ae66d408265',import.meta.url));
+  async loadPayload(){const response=await fetch(new URL('./generated/app-presentation.json?wh-pwa=265e9f9d08f16e29',import.meta.url));
     if(!response.ok)throw new Error('CSM V2 presentation unavailable');return response.json();},
-  async createRoster(options){return (await import('./roster-boot.mjs?wh-pwa=21ae2ae66d408265')).createBrowserRoster(options);}
+  async createRoster(options){return (await import('./roster-boot.mjs?wh-pwa=265e9f9d08f16e29')).createBrowserRoster(options);}
 });

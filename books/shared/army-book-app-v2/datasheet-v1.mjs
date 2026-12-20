@@ -1,17 +1,17 @@
-import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=21ae2ae66d408265';
-import {renderWeaponProfileTable,weaponProfileLayout,weaponFieldLabels} from './source-table.mjs?wh-pwa=21ae2ae66d408265';
-import {createEquipmentReferenceResolver} from './equipment-reference.mjs?wh-pwa=21ae2ae66d408265';
-import {focusedRuleField} from './rule-popup.mjs?wh-pwa=21ae2ae66d408265';
-import {createVisibleUnitArtLoader} from './datasheet-v1-layout.mjs?wh-pwa=21ae2ae66d408265';
-import {sourceSnapshot,sameSourceEvidence} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
-import {sourceRuleCaption,enhancementTextParts,incompleteExportCopy,physicalUnitCaption,physicalModelCaption,rosterBasePoints} from './cosmetics.mjs?wh-pwa=21ae2ae66d408265';
+import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=265e9f9d08f16e29';
+import {renderWeaponProfileTable,weaponProfileLayout,weaponFieldLabels} from './source-table.mjs?wh-pwa=265e9f9d08f16e29';
+import {createEquipmentReferenceResolver} from './equipment-reference.mjs?wh-pwa=265e9f9d08f16e29';
+import {focusedRuleField} from './rule-popup.mjs?wh-pwa=265e9f9d08f16e29';
+import {createVisibleUnitArtLoader} from './datasheet-v1-layout.mjs?wh-pwa=265e9f9d08f16e29';
+import {sourceSnapshot,sameSourceEvidence} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
+import {sourceRuleCaption,enhancementTextParts,incompleteExportCopy,physicalUnitCaption,physicalModelCaption,rosterBasePoints} from './cosmetics.mjs?wh-pwa=265e9f9d08f16e29';
 /** V1 presentation contract over V2 records. No eligibility or effect execution. */
-import {buildNormalDatasheetBindings,selectsNormalDatasheetBindings} from './normal-datasheet-bindings.mjs?wh-pwa=21ae2ae66d408265';
-import {collectAbilityReferences,projectAbilityPresentation,abilityPresentationLabel} from './ability-presentation.mjs?wh-pwa=21ae2ae66d408265';
-import {groupDisplayRecords,profileDisplayKey,weaponDisplayKey,projectSelectedComposition,uniformProfileAnnotations,countPhysicalCarriers,formatPhysicalCarriers,effectContributionKey,sourceTextBlocks,conditionalSourceTextKey,ruleReferenceTextFields} from './effective-datasheet-presentation.mjs?wh-pwa=21ae2ae66d408265';
-import {renderRosterPointsStatus} from './roster.mjs?wh-pwa=21ae2ae66d408265';
-import {rosterUnitNames} from './roster-labels.mjs?wh-pwa=21ae2ae66d408265';
-import {validateComponentDetachmentText,groupDetachmentTextRows,projectInstanceCards,prepareRosterPresentationCards,projectDetachmentFields,validateAttachedRuleTextPresentation,executableDetachmentSources} from './personal.mjs?wh-pwa=21ae2ae66d408265';
+import {buildNormalDatasheetBindings,selectsNormalDatasheetBindings} from './normal-datasheet-bindings.mjs?wh-pwa=265e9f9d08f16e29';
+import {collectAbilityReferences,projectAbilityPresentation,abilityPresentationLabel} from './ability-presentation.mjs?wh-pwa=265e9f9d08f16e29';
+import {groupDisplayRecords,profileDisplayKey,weaponDisplayKey,projectSelectedComposition,uniformProfileAnnotations,countPhysicalCarriers,formatPhysicalCarriers,effectContributionKey,sourceTextBlocks,conditionalSourceTextKey,ruleReferenceTextFields} from './effective-datasheet-presentation.mjs?wh-pwa=265e9f9d08f16e29';
+import {renderRosterPointsStatus} from './roster.mjs?wh-pwa=265e9f9d08f16e29';
+import {rosterUnitNames} from './roster-labels.mjs?wh-pwa=265e9f9d08f16e29';
+import {validateComponentDetachmentText,groupDetachmentTextRows,projectInstanceCards,prepareRosterPresentationCards,projectDetachmentFields,validateAttachedRuleTextPresentation,executableDetachmentSources} from './personal.mjs?wh-pwa=265e9f9d08f16e29';
 const sectionRoles = new Map([
   ['ABILITIES','abilities'],['WARGEAR ABILITIES','wargear-abilities'],
   ['UNIT COMPOSITION','composition'],['WARGEAR OPTIONS','wargear'],

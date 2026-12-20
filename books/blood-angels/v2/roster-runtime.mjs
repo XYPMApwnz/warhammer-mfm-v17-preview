@@ -1,9 +1,9 @@
-import {cloneSourceBook} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {cloneSourceBook} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 /** Native snapshot adapter to the existing shared runtime; no importer or
  * attachment permissions are invented here. Rebind physical conditions on load. */
-import {createRosterRuntime} from '../../shared/roster-v2/runtime.mjs?wh-pwa=21ae2ae66d408265';
-import {createBloodAngelsRuleSchema} from './rule-contract-schema.mjs?wh-pwa=21ae2ae66d408265';
-import {changeAttachment} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
+import {createRosterRuntime} from '../../shared/roster-v2/runtime.mjs?wh-pwa=265e9f9d08f16e29';
+import {createBloodAngelsRuleSchema} from './rule-contract-schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {changeAttachment} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
 const clone=structuredClone;
 export function createBloodAngelsRosterRuntime(built){
  const template=cloneSourceBook(built.book||built);let active=null,boundSchema=null;

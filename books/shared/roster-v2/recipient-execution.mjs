@@ -1,5 +1,5 @@
-import {resolveRecipient} from '../rule-contract-v2/recipients.mjs?wh-pwa=21ae2ae66d408265';
-import {getRecordedSourceIdentity,sameSourceEvidence,sourceSnapshot,copySourceEvidence} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {resolveRecipient} from '../rule-contract-v2/recipients.mjs?wh-pwa=265e9f9d08f16e29';
+import {getRecordedSourceIdentity,sameSourceEvidence,sourceSnapshot,copySourceEvidence} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 
 const legacyAddressFields=['targetBinding','targetSubject','unitScope','recipientSelectors','containingUnitScope',
   'targetRoleId','recipientRoleId','recipientRoleIds','recipientIds'];

@@ -1,6 +1,6 @@
 // Shared, browser-safe source declarations. Catalogs contain normalized values;
 // layouts contain structure and references only, never legacy provenance copies.
-import {catalogValue,catalogBinding} from './source-catalog.mjs?wh-pwa=21ae2ae66d408265';
+import {catalogValue,catalogBinding} from './source-catalog.mjs?wh-pwa=265e9f9d08f16e29';
 export const SOURCE_SCHEMA = 'source-refs/v1';
 export const sourceBundleKeys = Object.freeze(['sourceRefs', 'sourceBindings', 'sourceOwnership', 'sourceSchema', 'sourceRefCatalog', 'sourceLayoutCatalog', 'sourceContextCatalog']);
 const contexts = new WeakMap();

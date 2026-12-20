@@ -1,4 +1,4 @@
-import {getRecordedSourceIdentity} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {getRecordedSourceIdentity} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 /** Presentation-only import bindings quote the selected item's own canonical
  * source field. Ability headings remain independent gameplay content. */
 const equipment = [

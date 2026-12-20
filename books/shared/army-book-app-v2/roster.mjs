@@ -1,8 +1,8 @@
-import {createLifecycle} from './lifecycle.mjs?wh-pwa=21ae2ae66d408265';
-import {playerImportCopy,warlordDisplay,incompleteExportCopy,plainHeaderImportExplanation,rosterBasePoints,importMessages,importLabel,importChoiceOptions,importErrorCopy,importNoticeCopy,importNeedCopy} from './cosmetics.mjs?wh-pwa=21ae2ae66d408265';
-import {sourceSnapshot} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
-import {rosterUnitNames} from './roster-labels.mjs?wh-pwa=21ae2ae66d408265';
-import {importRosterNotices} from './import-notices.mjs?wh-pwa=21ae2ae66d408265';
+import {createLifecycle} from './lifecycle.mjs?wh-pwa=265e9f9d08f16e29';
+import {playerImportCopy,warlordDisplay,incompleteExportCopy,plainHeaderImportExplanation,rosterBasePoints,importMessages,importLabel,importChoiceOptions,importErrorCopy,importNoticeCopy,importNeedCopy} from './cosmetics.mjs?wh-pwa=265e9f9d08f16e29';
+import {sourceSnapshot} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
+import {rosterUnitNames} from './roster-labels.mjs?wh-pwa=265e9f9d08f16e29';
+import {importRosterNotices} from './import-notices.mjs?wh-pwa=265e9f9d08f16e29';
 /** Display the service's existing uncertainty; never calculate or complete costs. */
 export function renderRosterPointsStatus(document,{service,instanceId=null,titleForId=()=>null}) {
   const points=service?.points;

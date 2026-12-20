@@ -1,9 +1,9 @@
-import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=21ae2ae66d408265';
+import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=265e9f9d08f16e29';
 /** Bounded, typed applicability predicates. This module never reads source prose. */
-import {validateBookRecipients,recipientDeclarationView} from './recipients.mjs?wh-pwa=21ae2ae66d408265';
-import {conditionSpec,isCanonicalCondition,findConditionValue,declarationFieldArguments,translateFieldArguments} from './conditions.mjs?wh-pwa=21ae2ae66d408265';
-import {compileConditionSchema,validateBookConditions} from './conditions-build.mjs?wh-pwa=21ae2ae66d408265';
-import {getRecordedSourceIdentity} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {validateBookRecipients,recipientDeclarationView} from './recipients.mjs?wh-pwa=265e9f9d08f16e29';
+import {conditionSpec,isCanonicalCondition,findConditionValue,declarationFieldArguments,translateFieldArguments} from './conditions.mjs?wh-pwa=265e9f9d08f16e29';
+import {compileConditionSchema,validateBookConditions} from './conditions-build.mjs?wh-pwa=265e9f9d08f16e29';
+import {getRecordedSourceIdentity} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 export const subjects = Object.freeze(['MODEL','UNIT','FORMED_ATTACHED_UNIT','ROSTER']);
 export const levels = Object.freeze(['STATIC','ROSTER','BATTLE']);
 export const publicResult = Object.freeze({TRUE:'MATCH',FALSE:'NO_MATCH',UNKNOWN:'CONDITIONAL',INVALID:'INVALID'});

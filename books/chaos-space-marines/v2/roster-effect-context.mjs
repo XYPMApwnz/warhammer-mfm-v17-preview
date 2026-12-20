@@ -1,6 +1,6 @@
 /** Native source-specific selection legality; condition computation is shared. */
 const assert={ok:(condition,message)=>{if(!condition)throw new TypeError(message);}};
-import {createRosterConditionContext,prepareRosterConditionExecution} from '../../shared/roster-v2/condition-context.mjs?wh-pwa=21ae2ae66d408265';
+import {createRosterConditionContext,prepareRosterConditionExecution} from '../../shared/roster-v2/condition-context.mjs?wh-pwa=265e9f9d08f16e29';
 
 function validateSelections(book,state) {
   const records=new Map(book.entities.map(e=>[e.id,e]));

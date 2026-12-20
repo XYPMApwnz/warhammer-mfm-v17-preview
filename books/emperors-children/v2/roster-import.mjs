@@ -1,10 +1,10 @@
-import {createRosterImportService} from '../../shared/roster-v2/import-service.mjs?wh-pwa=21ae2ae66d408265';
-import {epicHeroUnitIds} from '../../shared/roster-v2/compatibility-context.mjs?wh-pwa=21ae2ae66d408265';
-import {createExportFactionCheck} from '../../shared/roster-v2/export-faction.mjs?wh-pwa=21ae2ae66d408265';
-import {normalizeImportLabel} from '../../shared/roster-v2/import.mjs?wh-pwa=21ae2ae66d408265';
-import {validateRoster,formRoster,selections,predicateContext} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
-import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=21ae2ae66d408265';
-import {getRecordedSourceIdentity,sourceSnapshot} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {createRosterImportService} from '../../shared/roster-v2/import-service.mjs?wh-pwa=265e9f9d08f16e29';
+import {epicHeroUnitIds} from '../../shared/roster-v2/compatibility-context.mjs?wh-pwa=265e9f9d08f16e29';
+import {createExportFactionCheck} from '../../shared/roster-v2/export-faction.mjs?wh-pwa=265e9f9d08f16e29';
+import {normalizeImportLabel} from '../../shared/roster-v2/import.mjs?wh-pwa=265e9f9d08f16e29';
+import {validateRoster,formRoster,selections,predicateContext} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {getRecordedSourceIdentity,sourceSnapshot} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 const clone=structuredClone,bladeId='detachment-carnival-of-excess:enhancement:3';
 const reject=(ok,message)=>{if(!ok)throw new TypeError(message);};
 
@@ -180,5 +180,5 @@ export function createECRosterImport(book) {
   return service;
 }
 export async function loadRosterImport({fetch:read=globalThis.fetch}={}){
-  const response=await read(new URL('./generated/roster-import.json?wh-pwa=21ae2ae66d408265',import.meta.url));reject(response.ok,'Unable to load EC import input');return createECRosterImport(await response.json());
+  const response=await read(new URL('./generated/roster-import.json?wh-pwa=265e9f9d08f16e29',import.meta.url));reject(response.ok,'Unable to load EC import input');return createECRosterImport(await response.json());
 }

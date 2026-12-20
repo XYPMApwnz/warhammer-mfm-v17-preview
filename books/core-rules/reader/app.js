@@ -28,9 +28,9 @@
   const presentation = JSON.parse(document.getElementById('readerPresentation')?.textContent || '{}');
   let referencesReady, searchReady;
   const referenceContext = () => referencesReady ??= Promise.all([
-    import('../../shared/army-book-app-v2/global-glossary.mjs?wh-pwa=21ae2ae66d408265'),
-    import('../../shared/army-book-app-v2/reference-contract.mjs?wh-pwa=21ae2ae66d408265'),
-    import('../../shared/army-book-app-v2/route-context.mjs?wh-pwa=21ae2ae66d408265')
+    import('../../shared/army-book-app-v2/global-glossary.mjs?wh-pwa=265e9f9d08f16e29'),
+    import('../../shared/army-book-app-v2/reference-contract.mjs?wh-pwa=265e9f9d08f16e29'),
+    import('../../shared/army-book-app-v2/route-context.mjs?wh-pwa=265e9f9d08f16e29')
   ]).then(([{adaptGlobalGlossary},{createReferenceContract},{encodeRoute}])=>{
     const corpus=window.WH40K_GLOSSARY_V2_INDEX,projection=adaptGlobalGlossary(corpus);
     const contract=createReferenceContract({cards:new Map(projection.cards.map(card=>[card.id,card])),index:projection.index});
@@ -40,7 +40,7 @@
     };
     return {contract,corpus,referenceURL};
   });
-  const searchContext = () => searchReady ??= Promise.all([referenceContext(),import('./mount.mjs?wh-pwa=21ae2ae66d408265')])
+  const searchContext = () => searchReady ??= Promise.all([referenceContext(),import('./mount.mjs?wh-pwa=265e9f9d08f16e29')])
   .then(async ([references,{loadReaderNavigation,createCoreReferenceRoutes}])=>{
     const {corpus}=references;
     const navigation=await loadReaderNavigation(window),routes=createCoreReferenceRoutes(corpus,navigation);

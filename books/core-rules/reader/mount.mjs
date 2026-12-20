@@ -1,7 +1,7 @@
-import {createLifecycle} from '../../shared/army-book-app-v2/lifecycle.mjs?wh-pwa=21ae2ae66d408265';
-import {encodeRoute,decodeRoute} from '../../shared/army-book-app-v2/route-context.mjs?wh-pwa=21ae2ae66d408265';
-import {adaptGlobalGlossary} from '../../shared/army-book-app-v2/global-glossary.mjs?wh-pwa=21ae2ae66d408265';
-import {createReferenceContract} from '../../shared/army-book-app-v2/reference-contract.mjs?wh-pwa=21ae2ae66d408265';
+import {createLifecycle} from '../../shared/army-book-app-v2/lifecycle.mjs?wh-pwa=265e9f9d08f16e29';
+import {encodeRoute,decodeRoute} from '../../shared/army-book-app-v2/route-context.mjs?wh-pwa=265e9f9d08f16e29';
+import {adaptGlobalGlossary} from '../../shared/army-book-app-v2/global-glossary.mjs?wh-pwa=265e9f9d08f16e29';
+import {createReferenceContract} from '../../shared/army-book-app-v2/reference-contract.mjs?wh-pwa=265e9f9d08f16e29';
 
 const readerURL=new URL('./index.html',import.meta.url);
 
@@ -45,7 +45,7 @@ export function createReaderNavigation({chapterURLs,placements,baseURL=readerURL
 export async function loadReaderNavigation(view,{signal}={}) {
   const [html,placements]=await Promise.all([
     view.fetch(readerURL,{signal}).then(response=>{if(!response.ok)throw new Error('Core navigation unavailable');return response.text();}),
-    view.fetch(new URL('./search-index.json?wh-pwa=21ae2ae66d408265',import.meta.url),{signal}).then(response=>{if(!response.ok)throw new Error('Core placements unavailable');return response.json();})
+    view.fetch(new URL('./search-index.json?wh-pwa=265e9f9d08f16e29',import.meta.url),{signal}).then(response=>{if(!response.ok)throw new Error('Core placements unavailable');return response.json();})
   ]);
   const source=new view.DOMParser().parseFromString(html,'text/html');
   return createReaderNavigation({chapterURLs:[readerURL.href,...[...source.querySelectorAll('.sidebar nav a[href]')].map(link=>link.getAttribute('href'))],placements});

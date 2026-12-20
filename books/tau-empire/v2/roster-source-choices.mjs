@@ -1,11 +1,11 @@
-import {epicHeroUnitIds} from '../../shared/roster-v2/compatibility-context.mjs?wh-pwa=21ae2ae66d408265';
+import {epicHeroUnitIds} from '../../shared/roster-v2/compatibility-context.mjs?wh-pwa=265e9f9d08f16e29';
 /** Book-owned source decisions over the existing physical selection snapshot.
  * These records select recipients; they never store computed abilities. */
-import {formRoster,selections} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
-import {createTauRuleSchema} from './rule-contract-schema.mjs?wh-pwa=21ae2ae66d408265';
-import {buildAttachmentFeasibility} from '../../shared/roster-v2/compatibility-feasibility.mjs?wh-pwa=21ae2ae66d408265';
-import {tauPrototypeField,tauPrototypeDecisions,validateTauPrototypeChoices,setTauPrototypeChoice} from './roster-weapon-choices.mjs?wh-pwa=21ae2ae66d408265';
-import {getRecordedSourceIdentity,sameSourceEvidence,sourceSnapshot,copySourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {formRoster,selections} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
+import {createTauRuleSchema} from './rule-contract-schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {buildAttachmentFeasibility} from '../../shared/roster-v2/compatibility-feasibility.mjs?wh-pwa=265e9f9d08f16e29';
+import {tauPrototypeField,tauPrototypeDecisions,validateTauPrototypeChoices,setTauPrototypeChoice} from './roster-weapon-choices.mjs?wh-pwa=265e9f9d08f16e29';
+import {getRecordedSourceIdentity,sameSourceEvidence,sourceSnapshot,copySourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 
 export const tauStudentRuleId='detachment-auxiliary-cadre:enhancement:1';
 export const tauStudentOptionId=tauStudentRuleId+'::choice::physical-recipients';

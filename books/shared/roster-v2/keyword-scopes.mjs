@@ -1,2 +1,2 @@
 /** Compatibility export: keyword layout ownership lives in the common access. */
-export {keywordScopesForUnit} from './keywords.mjs?wh-pwa=21ae2ae66d408265';
+export {keywordScopesForUnit} from './keywords.mjs?wh-pwa=265e9f9d08f16e29';

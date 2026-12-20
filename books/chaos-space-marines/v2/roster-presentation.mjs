@@ -1,4 +1,4 @@
-import {copySourceEvidence,cloneSourceBook} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {copySourceEvidence,cloneSourceBook} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 /** Book-owned bindings between canonical composition recipients and the shared
  * effective presentation interface. These views own no facts or effects. */
 const clone=value=>structuredClone(value);

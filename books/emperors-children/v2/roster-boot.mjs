@@ -1,11 +1,11 @@
-import {loadImportHeaderContext} from '../../shared/roster-v2/import.mjs?wh-pwa=21ae2ae66d408265';
-import {createECRosterAttachments} from './roster-attachments.mjs?wh-pwa=21ae2ae66d408265';
-import {createECRosterImport} from './roster-import.mjs?wh-pwa=21ae2ae66d408265';
-import {createRosterService} from '../../shared/roster-v2/runtime.mjs?wh-pwa=21ae2ae66d408265';
-import {createECRuleSchema,bladeId} from './rule-contract-schema.mjs?wh-pwa=21ae2ae66d408265';
-import {createFormationContext} from './rule-contract-formation-context.mjs?wh-pwa=21ae2ae66d408265';
-import {projectRosterRelated} from '../../shared/roster-v2/related.mjs?wh-pwa=21ae2ae66d408265';
-import {formRoster} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
+import {loadImportHeaderContext} from '../../shared/roster-v2/import.mjs?wh-pwa=265e9f9d08f16e29';
+import {createECRosterAttachments} from './roster-attachments.mjs?wh-pwa=265e9f9d08f16e29';
+import {createECRosterImport} from './roster-import.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRosterService} from '../../shared/roster-v2/runtime.mjs?wh-pwa=265e9f9d08f16e29';
+import {createECRuleSchema,bladeId} from './rule-contract-schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {createFormationContext} from './rule-contract-formation-context.mjs?wh-pwa=265e9f9d08f16e29';
+import {projectRosterRelated} from '../../shared/roster-v2/related.mjs?wh-pwa=265e9f9d08f16e29';
+import {formRoster} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
 const clone=structuredClone;
 const weaponKey=id=>'ec-weapon-choice/'+id;
 
@@ -73,6 +73,6 @@ export function createECBrowserRoster(book) {
   return service;
 }
 export async function createBrowserRoster({fetch:read=globalThis.fetch,presentation}={}) {
-  const response=await read(new URL('./generated/roster-attachments.json?wh-pwa=21ae2ae66d408265',import.meta.url));
+  const response=await read(new URL('./generated/roster-attachments.json?wh-pwa=265e9f9d08f16e29',import.meta.url));
   if(!response.ok)throw new Error('EC V2 roster input unavailable');return createECBrowserRoster(await loadImportHeaderContext(await response.json(),import.meta.url,read,presentation));
 }

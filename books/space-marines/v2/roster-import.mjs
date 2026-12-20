@@ -1,16 +1,16 @@
-import {cloneSourceBook} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {cloneSourceBook} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 /** Native New Recruit boundary over the established shared parser, physical
  * import service, attachment graph and runtime commit. No army legality rules. */
-import {createRosterImportService} from '../../shared/roster-v2/import-service.mjs?wh-pwa=21ae2ae66d408265';
-import {createExportFactionCheck} from '../../shared/roster-v2/export-faction.mjs?wh-pwa=21ae2ae66d408265';
-import {normalizeImportLabel,importModelLabelCandidates} from '../../shared/roster-v2/import.mjs?wh-pwa=21ae2ae66d408265';
-import {formRoster,predicateContext,validateRoster,selections} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
-import {enhancementOwnerContext,epicHeroUnitIds} from '../../shared/roster-v2/compatibility-context.mjs?wh-pwa=21ae2ae66d408265';
-import {createRosterService,rosterImportBindings,retainRosterBearerBindings} from '../../shared/roster-v2/runtime.mjs?wh-pwa=21ae2ae66d408265';
-import {createSpaceMarinesRosterRuntime} from './roster-runtime.mjs?wh-pwa=21ae2ae66d408265';
-import {createSpaceMarinesRuleSchema} from './rule-contract-schema.mjs?wh-pwa=21ae2ae66d408265';
-import {projectSpaceMarinesPaidOptions} from './roster-paid-options.mjs?wh-pwa=21ae2ae66d408265';
-import {sameSourceEvidence,copySourceEvidence,mergeSourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {createRosterImportService} from '../../shared/roster-v2/import-service.mjs?wh-pwa=265e9f9d08f16e29';
+import {createExportFactionCheck} from '../../shared/roster-v2/export-faction.mjs?wh-pwa=265e9f9d08f16e29';
+import {normalizeImportLabel,importModelLabelCandidates} from '../../shared/roster-v2/import.mjs?wh-pwa=265e9f9d08f16e29';
+import {formRoster,predicateContext,validateRoster,selections} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
+import {enhancementOwnerContext,epicHeroUnitIds} from '../../shared/roster-v2/compatibility-context.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRosterService,rosterImportBindings,retainRosterBearerBindings} from '../../shared/roster-v2/runtime.mjs?wh-pwa=265e9f9d08f16e29';
+import {createSpaceMarinesRosterRuntime} from './roster-runtime.mjs?wh-pwa=265e9f9d08f16e29';
+import {createSpaceMarinesRuleSchema} from './rule-contract-schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {projectSpaceMarinesPaidOptions} from './roster-paid-options.mjs?wh-pwa=265e9f9d08f16e29';
+import {sameSourceEvidence,copySourceEvidence,mergeSourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 
 const runtimeProofs=new WeakMap();
 const validatedSnapshot=value=>{const snapshot=structuredClone(value),proof=runtimeProofs.get(value);if(proof)runtimeProofs.set(snapshot,proof);return snapshot;};

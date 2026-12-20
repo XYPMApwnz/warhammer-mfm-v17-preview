@@ -1,9 +1,9 @@
-import {loadImportHeaderContext} from '../../shared/roster-v2/import.mjs?wh-pwa=21ae2ae66d408265';
-import {createTyranidsRosterImport} from './roster-import.mjs?wh-pwa=21ae2ae66d408265';
-import {createRosterRuntime,createRosterService,rosterImportBindings,rejectRosterImport} from '../../shared/roster-v2/runtime.mjs?wh-pwa=21ae2ae66d408265';
-import {formRoster} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
+import {loadImportHeaderContext} from '../../shared/roster-v2/import.mjs?wh-pwa=265e9f9d08f16e29';
+import {createTyranidsRosterImport} from './roster-import.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRosterRuntime,createRosterService,rosterImportBindings,rejectRosterImport} from '../../shared/roster-v2/runtime.mjs?wh-pwa=265e9f9d08f16e29';
+import {formRoster} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
 import {createTyranidsRuleSchema,tyranidsSourceChoiceInputs,preserveTyranidsSourceChoices,
-  setTyranidsSourceChoice,surpriseRuleId,trygonCharacterOptionId} from './roster-source-choices.mjs?wh-pwa=21ae2ae66d408265';
+  setTyranidsSourceChoice,surpriseRuleId,trygonCharacterOptionId} from './roster-source-choices.mjs?wh-pwa=265e9f9d08f16e29';
 
 /** Browser adapter for the existing Tyranids import and shared effect owners.
  * The generated input is the same contract-bearing book used by focused QA. */
@@ -83,7 +83,7 @@ export function createTyranidsBrowserRoster(book) {
 }
 
 export async function createBrowserRoster({fetch:read=globalThis.fetch,presentation}={}) {
-  const response=await read(new URL('./generated/roster-runtime.json?wh-pwa=21ae2ae66d408265',import.meta.url));
+  const response=await read(new URL('./generated/roster-runtime.json?wh-pwa=265e9f9d08f16e29',import.meta.url));
   if(!response.ok)throw new Error('Tyranids V2 roster input unavailable');
   return createTyranidsBrowserRoster(await loadImportHeaderContext(await response.json(),import.meta.url,read,presentation));
 }

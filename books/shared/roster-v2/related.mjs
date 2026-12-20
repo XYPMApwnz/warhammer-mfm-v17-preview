@@ -1,6 +1,6 @@
 /** Shared canonical roster compatibility view. No rule execution or inferred battle state. */
-import {evaluateRequiredRecipients,includeRecipientFeasibility,evaluateCompatibilityRole} from './compatibility-feasibility.mjs?wh-pwa=21ae2ae66d408265';
-import {enhancementOwnerContext,enhancementBearerEligible,epicHeroUnitIds,enhancementEligibilityState} from './compatibility-context.mjs?wh-pwa=21ae2ae66d408265';
+import {evaluateRequiredRecipients,includeRecipientFeasibility,evaluateCompatibilityRole} from './compatibility-feasibility.mjs?wh-pwa=265e9f9d08f16e29';
+import {enhancementOwnerContext,enhancementBearerEligible,epicHeroUnitIds,enhancementEligibilityState} from './compatibility-context.mjs?wh-pwa=265e9f9d08f16e29';
 const any = values=>values.includes('INVALID')?'INVALID':values.includes('TRUE')?'TRUE':values.includes('UNKNOWN')?'UNKNOWN':'FALSE';
 export function projectRosterRelated({book,state,projection,context,evaluateRole,publicResult},instanceId,detachmentId=null) {
   const records=new Map(book.entities.map(entity=>[entity.id,entity]));

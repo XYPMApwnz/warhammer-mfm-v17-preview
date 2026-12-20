@@ -24,7 +24,7 @@ export function loadRuntimeJSON(url,options) {
  try{return runtimeJSON(url,options).promise;}catch(error){return Promise.reject(error);}
 }
 
-const catalogURL=new URL('./source-catalog.json?wh-pwa=21ae2ae66d408265',import.meta.url);
+const catalogURL=new URL('./source-catalog.json?wh-pwa=265e9f9d08f16e29',import.meta.url);
 let catalog,catalogPromise,documents=new Map();
 const expanded=new Map();
 const freeze=value=>{if(value&&typeof value==='object'&&!Object.isFrozen(value)){for(const child of Object.values(value))freeze(child);Object.freeze(value);}return value;};

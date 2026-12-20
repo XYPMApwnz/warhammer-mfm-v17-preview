@@ -1,4 +1,4 @@
-@import './home.css?wh-pwa=21ae2ae66d408265';
+@import './home.css?wh-pwa=265e9f9d08f16e29';
 /* Neutral application chrome. Faction paint is owned by the active module. */
 body.v2-application { margin:0; min-height:100vh; background:#101216; color:#ece7dc; font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif; --v2-app-bar-height:64px; }
 [data-v2-shell] { min-width:0; }

@@ -2,9 +2,9 @@
  * Canonical source facts stay immutable. Derived clause addresses refer only to
  * already imported MODEL scopes; they never create a MODEL or guess a bearer.
  */
-import {recipientDeclarationView} from '../../shared/rule-contract-v2/recipients.mjs?wh-pwa=21ae2ae66d408265';
-import {finalizeOwnedRecipientBook} from '../../shared/rule-contract-v2/finalize-recipients.mjs?wh-pwa=21ae2ae66d408265';
-import {sameSourceEvidence,sourceSnapshot,copySourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {recipientDeclarationView} from '../../shared/rule-contract-v2/recipients.mjs?wh-pwa=265e9f9d08f16e29';
+import {finalizeOwnedRecipientBook} from '../../shared/rule-contract-v2/finalize-recipients.mjs?wh-pwa=265e9f9d08f16e29';
+import {sameSourceEvidence,sourceSnapshot,copySourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 
 const clone=structuredClone;
 const requireValue=(value,message)=>{if(!value)throw new TypeError(message);};

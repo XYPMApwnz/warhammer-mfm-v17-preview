@@ -1,15 +1,15 @@
-import {epicHeroUnitIds} from './compatibility-context.mjs?wh-pwa=21ae2ae66d408265';
+import {epicHeroUnitIds} from './compatibility-context.mjs?wh-pwa=265e9f9d08f16e29';
 /** Physical roster inputs for explicitly declared common condition computations.
  * An available computation never supplies values for undeclared parameter tuples.
  */
-import {createRuleContractSchema} from '../rule-contract-v2/schema.mjs?wh-pwa=21ae2ae66d408265';
-import {conditionIdentity} from '../rule-contract-v2/conditions.mjs?wh-pwa=21ae2ae66d408265';
-import {validateRoster,formRoster,withRosterDetachments} from './context.mjs?wh-pwa=21ae2ae66d408265';
-import {executeRosterEffects} from './effects.mjs?wh-pwa=21ae2ae66d408265';
+import {createRuleContractSchema} from '../rule-contract-v2/schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {conditionIdentity} from '../rule-contract-v2/conditions.mjs?wh-pwa=265e9f9d08f16e29';
+import {validateRoster,formRoster,withRosterDetachments} from './context.mjs?wh-pwa=265e9f9d08f16e29';
+import {executeRosterEffects} from './effects.mjs?wh-pwa=265e9f9d08f16e29';
 
-import {computeRosterCondition} from './condition-computations.mjs?wh-pwa=21ae2ae66d408265';
-export {computeRosterCondition} from './condition-computations.mjs?wh-pwa=21ae2ae66d408265';
-import {createRosterConditionBinding} from './condition-binding.mjs?wh-pwa=21ae2ae66d408265';
+import {computeRosterCondition} from './condition-computations.mjs?wh-pwa=265e9f9d08f16e29';
+export {computeRosterCondition} from './condition-computations.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRosterConditionBinding} from './condition-binding.mjs?wh-pwa=265e9f9d08f16e29';
 const clone=structuredClone;
 const computationArguments=binding=>({...binding.arguments,key:binding.key});
 const canonicalPlan=book=>Array.isArray(book.conditionComputations);

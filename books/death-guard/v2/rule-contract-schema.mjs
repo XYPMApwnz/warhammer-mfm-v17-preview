@@ -1,6 +1,6 @@
 /** DG owns its vocabulary; shared code owns the typed validation/evaluation kernel. */
-import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=21ae2ae66d408265';
-import {stateFields} from './rule-contract-state-fields.mjs?wh-pwa=21ae2ae66d408265';
+import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {stateFields} from './rule-contract-state-fields.mjs?wh-pwa=265e9f9d08f16e29';
 
 const schema=createRuleContractSchema({
   stateFields,

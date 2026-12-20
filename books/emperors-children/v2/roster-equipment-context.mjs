@@ -1,4 +1,4 @@
-import {selections} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
+import {selections} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
 const assert=(ok,message)=>{if(!ok)throw new TypeError(message);};
 /** Preserve known UNIT equipment without manufacturing unknown MODEL bearers.
  * Explicit physical rows retain their existing source-bound checks. */

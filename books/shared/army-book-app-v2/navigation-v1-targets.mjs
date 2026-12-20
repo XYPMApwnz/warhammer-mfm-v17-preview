@@ -1,5 +1,5 @@
 /** Actual V1 navigation highlight lifecycle; no factual dependencies. */
-import {createLifecycle} from './lifecycle.mjs?wh-pwa=21ae2ae66d408265';
+import {createLifecycle} from './lifecycle.mjs?wh-pwa=265e9f9d08f16e29';
 
 export class Highlighter{
     constructor({className='v1-navigation-destination',duration=2300,view=window,lifecycle}={}){

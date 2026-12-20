@@ -1,7 +1,7 @@
 /** Browser-native projection of reviewed source facts onto validated UNITs.
  * This accepts no Chapter selector, import header or snapshot proof field. */
-import {validateRoster} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
-import {sameSourceEvidence,copySourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {validateRoster} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
+import {sameSourceEvidence,copySourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 const clone=structuredClone;
 const requireValue=(condition,message)=>{if(!condition)throw new TypeError(message);};
 export function resolvePhysicalChapterContexts(book,input){

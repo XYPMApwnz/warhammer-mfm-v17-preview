@@ -1,11 +1,11 @@
-import {keywordField,requiredKeywordField} from '../keyword-values.mjs?wh-pwa=21ae2ae66d408265';
-import {getSourceContext,copySourceEvidence,mergeSourceEvidence} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
-import {projectConditionalRow} from './conditional-policy.mjs?wh-pwa=21ae2ae66d408265';
-import {resolveExecutionEffect,resolvePhysicalSelectionAttribution} from './recipient-execution.mjs?wh-pwa=21ae2ae66d408265';
-import {resolvePhysicalChoiceAttribution} from './physical-choice.mjs?wh-pwa=21ae2ae66d408265';
-import {resolveRecipient} from '../rule-contract-v2/recipients.mjs?wh-pwa=21ae2ae66d408265';
-import {projectAttachedRuleTexts} from './attached-rule-text.mjs?wh-pwa=21ae2ae66d408265';
-import {createSelectedSourceFieldPredicate,sourceEquipmentSelected} from './context.mjs?wh-pwa=21ae2ae66d408265';
+import {keywordField,requiredKeywordField} from '../keyword-values.mjs?wh-pwa=265e9f9d08f16e29';
+import {getSourceContext,copySourceEvidence,mergeSourceEvidence} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
+import {projectConditionalRow} from './conditional-policy.mjs?wh-pwa=265e9f9d08f16e29';
+import {resolveExecutionEffect,resolvePhysicalSelectionAttribution} from './recipient-execution.mjs?wh-pwa=265e9f9d08f16e29';
+import {resolvePhysicalChoiceAttribution} from './physical-choice.mjs?wh-pwa=265e9f9d08f16e29';
+import {resolveRecipient} from '../rule-contract-v2/recipients.mjs?wh-pwa=265e9f9d08f16e29';
+import {projectAttachedRuleTexts} from './attached-rule-text.mjs?wh-pwa=265e9f9d08f16e29';
+import {createSelectedSourceFieldPredicate,sourceEquipmentSelected} from './context.mjs?wh-pwa=265e9f9d08f16e29';
 /** Presentation snapshot of one physical component from an existing projection.
  * This does not evaluate rules or combine component inventories. */
 const clone=value=>structuredClone(value);

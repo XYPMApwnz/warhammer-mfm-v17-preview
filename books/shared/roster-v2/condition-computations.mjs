@@ -1,5 +1,5 @@
-import {epicHeroUnitIds} from './compatibility-context.mjs?wh-pwa=21ae2ae66d408265';
-import {createKeywordAccess,requiredKeywordField} from './keywords.mjs?wh-pwa=21ae2ae66d408265';
+import {epicHeroUnitIds} from './compatibility-context.mjs?wh-pwa=265e9f9d08f16e29';
+import {createKeywordAccess,requiredKeywordField} from './keywords.mjs?wh-pwa=265e9f9d08f16e29';
 
 /** Pure leaf computations shared by canonical and legacy condition contexts. */
 const assert={ok:(condition,message)=>{if(!condition)throw new TypeError(message);}};

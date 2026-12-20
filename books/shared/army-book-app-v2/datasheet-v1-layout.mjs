@@ -1,4 +1,4 @@
-import {createLifecycle} from './lifecycle.mjs?wh-pwa=21ae2ae66d408265';
+import {createLifecycle} from './lifecycle.mjs?wh-pwa=265e9f9d08f16e29';
 
 const cardLayouts = new WeakMap();
 const lifecycleByDocument = new WeakMap();

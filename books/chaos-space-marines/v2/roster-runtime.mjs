@@ -1,12 +1,12 @@
-import {createCSMRosterAttachments} from './roster-attachments.mjs?wh-pwa=21ae2ae66d408265';
-import {createCSMRosterImport} from './roster-import.mjs?wh-pwa=21ae2ae66d408265';
-import {buildCSMAttachmentInputs} from './roster-attachment-build.mjs?wh-pwa=21ae2ae66d408265';
-import {prepareCSMRosterDeclarations} from './roster-effect-context.mjs?wh-pwa=21ae2ae66d408265';
-import {changeAttachment,predicateContext} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
-import {validateRosterEffects} from '../../shared/roster-v2/effects.mjs?wh-pwa=21ae2ae66d408265';
-import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=21ae2ae66d408265';
-import {commitRosterImport} from '../../shared/roster-v2/runtime.mjs?wh-pwa=21ae2ae66d408265';
-import {cloneSourceBook} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {createCSMRosterAttachments} from './roster-attachments.mjs?wh-pwa=265e9f9d08f16e29';
+import {createCSMRosterImport} from './roster-import.mjs?wh-pwa=265e9f9d08f16e29';
+import {buildCSMAttachmentInputs} from './roster-attachment-build.mjs?wh-pwa=265e9f9d08f16e29';
+import {prepareCSMRosterDeclarations} from './roster-effect-context.mjs?wh-pwa=265e9f9d08f16e29';
+import {changeAttachment,predicateContext} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
+import {validateRosterEffects} from '../../shared/roster-v2/effects.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {commitRosterImport} from '../../shared/roster-v2/runtime.mjs?wh-pwa=265e9f9d08f16e29';
+import {cloneSourceBook} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 
 /** Compose native import + attachment state with the existing interpreter.
  * All rebuilds start from immutable canonical inputs. No presentation is mounted. */

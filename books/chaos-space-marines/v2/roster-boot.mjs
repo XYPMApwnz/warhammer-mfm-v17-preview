@@ -1,12 +1,12 @@
-import {loadImportHeaderContext} from '../../shared/roster-v2/import.mjs?wh-pwa=21ae2ae66d408265';
-import {createCSMRosterRuntime} from './roster-runtime.mjs?wh-pwa=21ae2ae66d408265';
-import {createCSMRosterImport} from './roster-import.mjs?wh-pwa=21ae2ae66d408265';
-import {createCSMRosterEffectContext} from './roster-effect-context.mjs?wh-pwa=21ae2ae66d408265';
-import {normalizeCSMEffectiveBook} from './roster-presentation.mjs?wh-pwa=21ae2ae66d408265';
-import {projectEffectiveInstance} from '../../shared/roster-v2/effective-instance.mjs?wh-pwa=21ae2ae66d408265';
-import {projectRosterRelated} from '../../shared/roster-v2/related.mjs?wh-pwa=21ae2ae66d408265';
-import {bindImportedEnhancementBearers} from '../../shared/roster-v2/enhancement-bearers.mjs?wh-pwa=21ae2ae66d408265';
-import {createRosterService,rejectRosterImport} from '../../shared/roster-v2/runtime.mjs?wh-pwa=21ae2ae66d408265';
+import {loadImportHeaderContext} from '../../shared/roster-v2/import.mjs?wh-pwa=265e9f9d08f16e29';
+import {createCSMRosterRuntime} from './roster-runtime.mjs?wh-pwa=265e9f9d08f16e29';
+import {createCSMRosterImport} from './roster-import.mjs?wh-pwa=265e9f9d08f16e29';
+import {createCSMRosterEffectContext} from './roster-effect-context.mjs?wh-pwa=265e9f9d08f16e29';
+import {normalizeCSMEffectiveBook} from './roster-presentation.mjs?wh-pwa=265e9f9d08f16e29';
+import {projectEffectiveInstance} from '../../shared/roster-v2/effective-instance.mjs?wh-pwa=265e9f9d08f16e29';
+import {projectRosterRelated} from '../../shared/roster-v2/related.mjs?wh-pwa=265e9f9d08f16e29';
+import {bindImportedEnhancementBearers} from '../../shared/roster-v2/enhancement-bearers.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRosterService,rejectRosterImport} from '../../shared/roster-v2/runtime.mjs?wh-pwa=265e9f9d08f16e29';
 
 /** Adapt the existing native roster service to the common UI service contract.
  * Execution, import and attachment legality remain with their existing owners. */

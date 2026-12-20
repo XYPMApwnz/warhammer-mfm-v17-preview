@@ -1,7 +1,7 @@
-import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=21ae2ae66d408265';
+import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=265e9f9d08f16e29';
 /** Source-declared prerequisites for attached text only. These inputs never
  * enter the effect interpreter or turn a battle event into a roster fact. */
-import {translateFieldArguments} from '../rule-contract-v2/conditions.mjs?wh-pwa=21ae2ae66d408265';
+import {translateFieldArguments} from '../rule-contract-v2/conditions.mjs?wh-pwa=265e9f9d08f16e29';
 
 const requireValue=(ok,message)=>{if(!ok)throw new TypeError('Text roster fact: '+message);};
 const leaves=node=>node?.op?(node.args||[]).flatMap(leaves):node?[node]:[];

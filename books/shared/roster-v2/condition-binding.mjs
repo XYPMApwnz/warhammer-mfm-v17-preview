@@ -1,15 +1,15 @@
-import {epicHeroUnitIds} from './compatibility-context.mjs?wh-pwa=21ae2ae66d408265';
+import {epicHeroUnitIds} from './compatibility-context.mjs?wh-pwa=265e9f9d08f16e29';
 /** Compose declared physical condition inputs without choosing a book, inferring
  * facts, or changing the caller's evaluator/Detachment wrapper position.
  * Inputs are data; source owners still validate their selections and evidence.
  */
-import {conditionSpec,setConditionValue} from '../rule-contract-v2/conditions.mjs?wh-pwa=21ae2ae66d408265';
-import {formRoster,withRosterDetachments} from './context.mjs?wh-pwa=21ae2ae66d408265';
-import {computeRosterCondition} from './condition-computations.mjs?wh-pwa=21ae2ae66d408265';
+import {conditionSpec,setConditionValue} from '../rule-contract-v2/conditions.mjs?wh-pwa=265e9f9d08f16e29';
+import {formRoster,withRosterDetachments} from './context.mjs?wh-pwa=265e9f9d08f16e29';
+import {computeRosterCondition} from './condition-computations.mjs?wh-pwa=265e9f9d08f16e29';
 import {createPhysicalEquipmentConditionContext,createVerifiedPhysicalConditionContext,
   createSourceEquipmentConditionContext,createSelectedSourceChoiceConditionContext,
   createEquippedWeaponChoiceConditionContext,createInitialAttachmentConditionContext,
-  withDefaultConditionValue} from './physical-condition-context.mjs?wh-pwa=21ae2ae66d408265';
+  withDefaultConditionValue} from './physical-condition-context.mjs?wh-pwa=265e9f9d08f16e29';
 
 const identity=context=>context;
 const requireValue=(value,message)=>{if(!value)throw new TypeError('Roster condition binding: '+message);};

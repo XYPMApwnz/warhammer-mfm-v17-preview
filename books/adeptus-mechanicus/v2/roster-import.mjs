@@ -1,8 +1,8 @@
-import {appendModelNameAliases} from '../../shared/roster-v2/model-name-aliases.mjs?wh-pwa=21ae2ae66d408265';
-import {loadRuntimeJSON} from '../../shared/source-refs-v2/source-catalog.mjs?wh-pwa=21ae2ae66d408265';
-const modelNames=await loadRuntimeJSON(new URL('./model-name-aliases.json?wh-pwa=21ae2ae66d408265',import.meta.url));
-import {createRosterImportService} from '../../shared/roster-v2/import-service.mjs?wh-pwa=21ae2ae66d408265';
-import {getRecordedSourceIdentity} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {appendModelNameAliases} from '../../shared/roster-v2/model-name-aliases.mjs?wh-pwa=265e9f9d08f16e29';
+import {loadRuntimeJSON} from '../../shared/source-refs-v2/source-catalog.mjs?wh-pwa=265e9f9d08f16e29';
+const modelNames=await loadRuntimeJSON(new URL('./model-name-aliases.json?wh-pwa=265e9f9d08f16e29',import.meta.url));
+import {createRosterImportService} from '../../shared/roster-v2/import-service.mjs?wh-pwa=265e9f9d08f16e29';
+import {getRecordedSourceIdentity} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 
 /** Book title and the catalogue name in sources/bsdata-adeptus-mechanicus-11e.json. */
 export const factionIdentityLabels=Object.freeze(['Adeptus Mechanicus','Imperium - Adeptus Mechanicus']);

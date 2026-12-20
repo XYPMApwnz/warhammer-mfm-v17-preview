@@ -1,6 +1,6 @@
 /** Existing T’au typed schema factory, shared by the offline producer and browser. */
-import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=21ae2ae66d408265';
-import {createRosterConditionBinding} from '../../shared/roster-v2/condition-binding.mjs?wh-pwa=21ae2ae66d408265';
+import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRosterConditionBinding} from '../../shared/roster-v2/condition-binding.mjs?wh-pwa=265e9f9d08f16e29';
 
 export function createTauRuleSchema({book,state,inputs=[]}={}){
   const schema=createRuleContractSchema({stateFields:{

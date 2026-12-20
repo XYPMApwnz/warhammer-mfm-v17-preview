@@ -1,16 +1,16 @@
-import {cloneSourceBook} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
-import {createRosterImportService,createSavedModelReferenceCheck} from '../../shared/roster-v2/import-service.mjs?wh-pwa=21ae2ae66d408265';
-import {epicHeroUnitIds} from '../../shared/roster-v2/compatibility-context.mjs?wh-pwa=21ae2ae66d408265';
-import {createExportFactionCheck} from '../../shared/roster-v2/export-faction.mjs?wh-pwa=21ae2ae66d408265';
-import {resolveSingletonCompositionMember} from '../../shared/roster-v2/singleton-model-import.mjs?wh-pwa=21ae2ae66d408265';
-import {normalizeImportLabel} from '../../shared/roster-v2/import.mjs?wh-pwa=21ae2ae66d408265';
-import {validateRoster,formRoster,selections,changeAttachment} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
-import {createRosterRuntime} from '../../shared/roster-v2/runtime.mjs?wh-pwa=21ae2ae66d408265';
-import {createTauRuleSchema} from './rule-contract-schema.mjs?wh-pwa=21ae2ae66d408265';
+import {cloneSourceBook} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRosterImportService,createSavedModelReferenceCheck} from '../../shared/roster-v2/import-service.mjs?wh-pwa=265e9f9d08f16e29';
+import {epicHeroUnitIds} from '../../shared/roster-v2/compatibility-context.mjs?wh-pwa=265e9f9d08f16e29';
+import {createExportFactionCheck} from '../../shared/roster-v2/export-faction.mjs?wh-pwa=265e9f9d08f16e29';
+import {resolveSingletonCompositionMember} from '../../shared/roster-v2/singleton-model-import.mjs?wh-pwa=265e9f9d08f16e29';
+import {normalizeImportLabel} from '../../shared/roster-v2/import.mjs?wh-pwa=265e9f9d08f16e29';
+import {validateRoster,formRoster,selections,changeAttachment} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRosterRuntime} from '../../shared/roster-v2/runtime.mjs?wh-pwa=265e9f9d08f16e29';
+import {createTauRuleSchema} from './rule-contract-schema.mjs?wh-pwa=265e9f9d08f16e29';
 import {validateTauSourceChoices,validateTauAttachmentSourceConditions,setTauStudentChoice,
-  tauSourceChoiceInputs,preserveTauSourceChoices} from './roster-source-choices.mjs?wh-pwa=21ae2ae66d408265';
-import {validateTauPrototypeChoices,setTauPrototypeChoice} from './roster-weapon-choices.mjs?wh-pwa=21ae2ae66d408265';
-import {sameSourceEvidence,copySourceEvidence,mergeSourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+  tauSourceChoiceInputs,preserveTauSourceChoices} from './roster-source-choices.mjs?wh-pwa=265e9f9d08f16e29';
+import {validateTauPrototypeChoices,setTauPrototypeChoice} from './roster-weapon-choices.mjs?wh-pwa=265e9f9d08f16e29';
+import {sameSourceEvidence,copySourceEvidence,mergeSourceEvidence} from '../../shared/source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 
 const copy=structuredClone,same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 const requireValue=(ok,message)=>{if(!ok)throw new TypeError(message);};

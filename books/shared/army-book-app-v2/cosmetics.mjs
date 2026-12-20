@@ -1,5 +1,5 @@
 /** Display-only formatting. Accepted fields and roster state stay untouched. */
-import {rosterUnitNames} from './roster-labels.mjs?wh-pwa=21ae2ae66d408265';
+import {rosterUnitNames} from './roster-labels.mjs?wh-pwa=265e9f9d08f16e29';
 /** A failed offline fetch cannot obtain a book that has not been saved yet. */
 export const armyBookLoadCopy=Object.freeze({
   title:'Army Book unavailable',

@@ -1,8 +1,8 @@
-import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=21ae2ae66d408265';
+import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=265e9f9d08f16e29';
 /** Disposable capability bounds and mandatory-recipient feasibility.
  * Only typed canonical identities/relations enter this module; no source prose.
  */
-import {resolveRecipient} from '../rule-contract-v2/recipients.mjs?wh-pwa=21ae2ae66d408265';
+import {resolveRecipient} from '../rule-contract-v2/recipients.mjs?wh-pwa=265e9f9d08f16e29';
 export function buildAttachmentFeasibility(book, composition) {
   const units=book.entities.filter(e=>e.kind==='DATASHEET');
   const compositionKeys=composition.map(row=>row.unitId+'\0'+row.profileId);

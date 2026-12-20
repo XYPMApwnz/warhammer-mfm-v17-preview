@@ -1,5 +1,5 @@
 /** Catalog articles and popups share this presentation, not generic record cards. */
-import {hasSourceTableLayout, renderSourceTable,inlineTableField,renderReferenceWeapon} from './source-table.mjs?wh-pwa=21ae2ae66d408265';
+import {hasSourceTableLayout, renderSourceTable,inlineTableField,renderReferenceWeapon} from './source-table.mjs?wh-pwa=265e9f9d08f16e29';
 export function createReferencePresenter({el,factValue,anchor,contract,cards,payload,allowedIds,renderWeapon,renderProfile,linkTerms=()=>{}}) {
   const value=(tag,field)=>{const node=factValue(tag,field);node.className='reference-fact';return node;};
   function render(id,{popup=false}={}) {

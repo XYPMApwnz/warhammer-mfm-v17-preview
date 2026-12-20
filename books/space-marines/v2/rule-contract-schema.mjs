@@ -1,6 +1,6 @@
 /** Existing typed V2 applicability vocabulary; no Space Marines operations. */
-import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=21ae2ae66d408265';
-import {createRosterConditionBinding} from '../../shared/roster-v2/condition-binding.mjs?wh-pwa=21ae2ae66d408265';
+import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRosterConditionBinding} from '../../shared/roster-v2/condition-binding.mjs?wh-pwa=265e9f9d08f16e29';
 
 export function createSpaceMarinesRuleSchema({book,state,conditionInputs=[]}={}){
   const schema=createRuleContractSchema({stateFields:{

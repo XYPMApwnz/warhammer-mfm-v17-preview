@@ -1,4 +1,4 @@
-import {normalizeGlossaryQuery} from './glossary.mjs?wh-pwa=21ae2ae66d408265';
+import {normalizeGlossaryQuery} from './glossary.mjs?wh-pwa=265e9f9d08f16e29';
 
 // Presentation metadata, never a second registry of definitions or identities.
 const categories = Object.freeze({

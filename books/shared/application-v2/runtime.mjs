@@ -1,12 +1,12 @@
-import {loadSourceCatalog} from '../source-refs-v2/source-catalog.mjs?wh-pwa=21ae2ae66d408265';
-import {createLifecycle} from '../army-book-app-v2/lifecycle.mjs?wh-pwa=21ae2ae66d408265';
-import {mount} from '../army-book-app-v2/runtime.mjs?wh-pwa=21ae2ae66d408265';
-import {applicationRouteURL,resolveApplicationRoute} from './routes.mjs?wh-pwa=21ae2ae66d408265';
-import {createHomePresenter,createHomeBranding} from './home.mjs?wh-pwa=21ae2ae66d408265';
-import {mountGlobalGlossary} from './glossary.mjs?wh-pwa=21ae2ae66d408265';
-import {loadDetachmentPresentationSources} from '../army-book-app-v2/personal.mjs?wh-pwa=21ae2ae66d408265';
-import {createSourceMetadataLoader,createSourcesLine} from './source-metadata.mjs?wh-pwa=21ae2ae66d408265';
-import {armyBookLoadCopy} from '../army-book-app-v2/cosmetics.mjs?wh-pwa=21ae2ae66d408265';
+import {loadSourceCatalog} from '../source-refs-v2/source-catalog.mjs?wh-pwa=265e9f9d08f16e29';
+import {createLifecycle} from '../army-book-app-v2/lifecycle.mjs?wh-pwa=265e9f9d08f16e29';
+import {mount} from '../army-book-app-v2/runtime.mjs?wh-pwa=265e9f9d08f16e29';
+import {applicationRouteURL,resolveApplicationRoute} from './routes.mjs?wh-pwa=265e9f9d08f16e29';
+import {createHomePresenter,createHomeBranding} from './home.mjs?wh-pwa=265e9f9d08f16e29';
+import {mountGlobalGlossary} from './glossary.mjs?wh-pwa=265e9f9d08f16e29';
+import {loadDetachmentPresentationSources} from '../army-book-app-v2/personal.mjs?wh-pwa=265e9f9d08f16e29';
+import {createSourceMetadataLoader,createSourcesLine} from './source-metadata.mjs?wh-pwa=265e9f9d08f16e29';
+import {armyBookLoadCopy} from '../army-book-app-v2/cosmetics.mjs?wh-pwa=265e9f9d08f16e29';
 
 /** Top-level destinations only. ArmyBookApp retains all book/roster/reference logic. */
 export function createApplication(document,{registry,entryURL=new URL('../../../v2/app.html',import.meta.url).href,root=document.body}={}) {
@@ -22,7 +22,7 @@ export function createApplication(document,{registry,entryURL=new URL('../../../
   let homeSourceMetadata=null;
   const primary=el('nav','v2-primary-nav');primary.dataset.v2PrimaryNav='';primary.setAttribute('aria-label','Application navigation');
   const moduleRoot=el('div','v2-module-root');moduleRoot.dataset.v2MountRoot='';
-  const style=el('link');style.rel='stylesheet';style.href=new URL('./shell.css?wh-pwa=21ae2ae66d408265',import.meta.url).href;document.head.append(style);
+  const style=el('link');style.rel='stylesheet';style.href=new URL('./shell.css?wh-pwa=265e9f9d08f16e29',import.meta.url).href;document.head.append(style);
   header.append(brand,primary);shell.append(header,moduleRoot);root.append(shell);document.body.classList.add('v2-application');
   let activeModule=null,activeBookId=null,activeModuleKind=null,generation=0,ready=Promise.resolve(),currentRoute=null;
   let renderedAddress=view.location.href,renderedState=view.history.state;
@@ -119,7 +119,7 @@ export function createApplication(document,{registry,entryURL=new URL('../../../
         if(!await transitionAllowed(token))return activeModule;
         const guarded=typeof view.WHOfflineStatus?.checkRunningVersion==='function';
         if(activeModuleKind==='CORE_RULES'&&activeModule&&!guarded){await activeModule.sync(route);if(lifecycle.active&&token===generation){rememberRenderedLocation();updateNavigation();}return activeModule;}
-        const {mountCoreReader}=await import('../../core-rules/reader/mount.mjs?wh-pwa=21ae2ae66d408265');
+        const {mountCoreReader}=await import('../../core-rules/reader/mount.mjs?wh-pwa=265e9f9d08f16e29');
         if(!await transitionAllowed(token,startedOnline))return activeModule;
         if(guarded){
           const previousNodes=[...moduleRoot.childNodes];
@@ -152,11 +152,11 @@ export function createApplication(document,{registry,entryURL=new URL('../../../
       const token=++generation;
       try {
         if(!await transitionAllowed(token))return activeModule;
-        const response=await view.fetch(new URL('../../../glossary/v2/generated/index.en.json?wh-pwa=21ae2ae66d408265',import.meta.url));
+        const response=await view.fetch(new URL('../../../glossary/v2/generated/index.en.json?wh-pwa=265e9f9d08f16e29',import.meta.url));
         if(!response.ok)throw new Error('Glossary unavailable');const corpus=await response.json();
         // Core placements enrich navigation; they are not a dependency of the catalog.
         const loadCoreRoutes=async signal=>{
-          const {loadReaderNavigation,createCoreReferenceRoutes}=await import('../../core-rules/reader/mount.mjs?wh-pwa=21ae2ae66d408265');
+          const {loadReaderNavigation,createCoreReferenceRoutes}=await import('../../core-rules/reader/mount.mjs?wh-pwa=265e9f9d08f16e29');
           return createCoreReferenceRoutes(corpus,await loadReaderNavigation(view,{signal}));
         };
         if(!await transitionAllowed(token,startedOnline))return activeModule;

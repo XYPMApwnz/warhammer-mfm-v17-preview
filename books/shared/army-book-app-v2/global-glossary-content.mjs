@@ -1,4 +1,4 @@
-import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=21ae2ae66d408265';
+import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=265e9f9d08f16e29';
 /** Pure display projection of the enrolled global corpus. No identity, alias, search or route policy. */
 export function createGlobalGlossaryContent({entries, bookId:defaultBookId='', registryLabels={}}) {
   if(!Array.isArray(entries))throw new TypeError('Global glossary entries are required');

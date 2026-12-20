@@ -1,6 +1,6 @@
-import {createGlobalGlossaryContent} from './global-glossary-content.mjs?wh-pwa=21ae2ae66d408265';
-import {validateGlossary} from './glossary.mjs?wh-pwa=21ae2ae66d408265';
-import {bindInlineSourceTables} from './source-table.mjs?wh-pwa=21ae2ae66d408265';
+import {createGlobalGlossaryContent} from './global-glossary-content.mjs?wh-pwa=265e9f9d08f16e29';
+import {validateGlossary} from './glossary.mjs?wh-pwa=265e9f9d08f16e29';
+import {bindInlineSourceTables} from './source-table.mjs?wh-pwa=265e9f9d08f16e29';
 
 const human=value=>String(value||'Reference').replace(/[-_]/g,' ').replace(/\b\w/g,c=>c.toUpperCase());
 const escape=value=>String(value).replaceAll('~','~0').replaceAll('/','~1');

@@ -1,4 +1,4 @@
-import {copySourceEvidence} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {copySourceEvidence} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 // Disposable presentation/search projection. Definitions remain in canonical cards.
 export const GLOSSARY_SCHEMA = 'army-book-glossary/v2';
 

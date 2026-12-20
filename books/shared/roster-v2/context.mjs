@@ -1,7 +1,7 @@
 /** Roster UNIT instances. Composition/profile scopes are not individual-model simulations. */
-import {getRecordedSourceIdentity,registerBookSources} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
-import {epicHeroUnitIds} from './compatibility-context.mjs?wh-pwa=21ae2ae66d408265';
-import {createKeywordAccess,keywordValues,requiredKeywordField,keywordField} from './keywords.mjs?wh-pwa=21ae2ae66d408265';
+import {getRecordedSourceIdentity,registerBookSources} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
+import {epicHeroUnitIds} from './compatibility-context.mjs?wh-pwa=265e9f9d08f16e29';
+import {createKeywordAccess,keywordValues,requiredKeywordField,keywordField} from './keywords.mjs?wh-pwa=265e9f9d08f16e29';
 const copy = value => structuredClone(value);
 const assert = (value, message) => { if (!value) throw new TypeError(message); };
 const positive = value => Number.isSafeInteger(value) && value > 0;

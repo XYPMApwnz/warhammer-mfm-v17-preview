@@ -1,4 +1,4 @@
-import {copySourceEvidence,sourceSnapshot} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {copySourceEvidence,sourceSnapshot} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 /** Normal-book presentation relations. Facts and roster projections stay immutable. */
 export function buildNormalDatasheetBindings(model, records, bindings = {}) {
   const entities = new Map(model.entities.map(entity => [entity.id, entity]));

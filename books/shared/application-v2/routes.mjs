@@ -1,4 +1,4 @@
-import {decodeRoute,encodeRoute} from '../army-book-app-v2/route-context.mjs?wh-pwa=21ae2ae66d408265';
+import {decodeRoute,encodeRoute} from '../army-book-app-v2/route-context.mjs?wh-pwa=265e9f9d08f16e29';
 
 /** Shell selectors are not canonical entities. Bound entities use the existing contract. */
 export function resolveApplicationRoute(address,registry) {

@@ -1,10 +1,10 @@
-import {loadImportHeaderContext} from '../../shared/roster-v2/import.mjs?wh-pwa=21ae2ae66d408265';
-import {createTauRosterImport,createTauRosterRuntime} from './roster-import.mjs?wh-pwa=21ae2ae66d408265';
-import {formRoster,changeAttachment,selections} from '../../shared/roster-v2/context.mjs?wh-pwa=21ae2ae66d408265';
-import {preserveTauSourceChoices,validateTauAttachmentSourceConditions,tauStudentRuleId,tauStudentOptionId,tauStudentField} from './roster-source-choices.mjs?wh-pwa=21ae2ae66d408265';
-import {tauPrototypeDecisions} from './roster-weapon-choices.mjs?wh-pwa=21ae2ae66d408265';
-import {pendingPhysicalBindings} from './rule-contract-declarations.mjs?wh-pwa=21ae2ae66d408265';
-import {createRosterService,rosterImportBindings,rejectRosterImport} from '../../shared/roster-v2/runtime.mjs?wh-pwa=21ae2ae66d408265';
+import {loadImportHeaderContext} from '../../shared/roster-v2/import.mjs?wh-pwa=265e9f9d08f16e29';
+import {createTauRosterImport,createTauRosterRuntime} from './roster-import.mjs?wh-pwa=265e9f9d08f16e29';
+import {formRoster,changeAttachment,selections} from '../../shared/roster-v2/context.mjs?wh-pwa=265e9f9d08f16e29';
+import {preserveTauSourceChoices,validateTauAttachmentSourceConditions,tauStudentRuleId,tauStudentOptionId,tauStudentField} from './roster-source-choices.mjs?wh-pwa=265e9f9d08f16e29';
+import {tauPrototypeDecisions} from './roster-weapon-choices.mjs?wh-pwa=265e9f9d08f16e29';
+import {pendingPhysicalBindings} from './rule-contract-declarations.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRosterService,rosterImportBindings,rejectRosterImport} from '../../shared/roster-v2/runtime.mjs?wh-pwa=265e9f9d08f16e29';
 
 const reference=(unit,weapon)=>({unitInstanceId:unit.instanceId,scopeId:weapon.scopeId??null,
   selectionKey:weapon.selectionKey,canonicalProfileId:weapon.canonicalProfileId});
@@ -91,7 +91,7 @@ export function createTauBrowserRoster(book){
 }
 
 export async function createBrowserRoster({fetch:read=globalThis.fetch,presentation}={}){
-  const response=await read(new URL('./generated/roster-import.json?wh-pwa=21ae2ae66d408265',import.meta.url));
+  const response=await read(new URL('./generated/roster-import.json?wh-pwa=265e9f9d08f16e29',import.meta.url));
   if(!response.ok)throw new Error('T’au V2 roster input unavailable');
   return createTauBrowserRoster(await loadImportHeaderContext(await response.json(),import.meta.url,read,presentation));
 }

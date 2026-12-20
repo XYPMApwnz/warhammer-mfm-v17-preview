@@ -1,13 +1,13 @@
-import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=21ae2ae66d408265';
+import {requiredKeywordField} from '../keyword-values.mjs?wh-pwa=265e9f9d08f16e29';
 /** Read-only text propagation through recorded recipient paths in the current
  * physical attachment group. This does not execute an effect or infer a fact. */
-import {presentationRecipientLinks,validatePresentationRecipientLink,validateRuleRecipients} from '../rule-contract-v2/recipients.mjs?wh-pwa=21ae2ae66d408265';
-import {getRecordedSourceIdentity,copySourceEvidence} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
-import {predicateContext,createSelectedSourceFieldPredicate,sourceEquipmentSelected} from './context.mjs?wh-pwa=21ae2ae66d408265';
-import {equipmentSatisfied} from './effects.mjs?wh-pwa=21ae2ae66d408265';
-import {enhancementOwnerContext} from './compatibility-context.mjs?wh-pwa=21ae2ae66d408265';
-import {resolvePhysicalStaticModelEffects} from './physical-static-model.mjs?wh-pwa=21ae2ae66d408265';
-import {createTextRosterFactEvaluator} from './text-roster-facts.mjs?wh-pwa=21ae2ae66d408265';
+import {presentationRecipientLinks,validatePresentationRecipientLink,validateRuleRecipients} from '../rule-contract-v2/recipients.mjs?wh-pwa=265e9f9d08f16e29';
+import {getRecordedSourceIdentity,copySourceEvidence} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
+import {predicateContext,createSelectedSourceFieldPredicate,sourceEquipmentSelected} from './context.mjs?wh-pwa=265e9f9d08f16e29';
+import {equipmentSatisfied} from './effects.mjs?wh-pwa=265e9f9d08f16e29';
+import {enhancementOwnerContext} from './compatibility-context.mjs?wh-pwa=265e9f9d08f16e29';
+import {resolvePhysicalStaticModelEffects} from './physical-static-model.mjs?wh-pwa=265e9f9d08f16e29';
+import {createTextRosterFactEvaluator} from './text-roster-facts.mjs?wh-pwa=265e9f9d08f16e29';
 
 const at=(value,path)=>path.reduce((item,key)=>item?.[key],value);
 const all=values=>values.includes('FALSE')?'FALSE':values.every(value=>value==='TRUE')?'TRUE':'UNKNOWN';

@@ -1,7 +1,7 @@
-import {resolveExecutionEffect,physicalSelectionOwner} from './recipient-execution.mjs?wh-pwa=21ae2ae66d408265';
-import {selections,formRoster} from './context.mjs?wh-pwa=21ae2ae66d408265';
-import {epicHeroUnitIds} from './compatibility-context.mjs?wh-pwa=21ae2ae66d408265';
-import {getRecordedSourceIdentity,sameSourceEvidence,sourceSnapshot,copySourceEvidence} from '../source-refs-v2/source-refs.mjs?wh-pwa=21ae2ae66d408265';
+import {resolveExecutionEffect,physicalSelectionOwner} from './recipient-execution.mjs?wh-pwa=265e9f9d08f16e29';
+import {selections,formRoster} from './context.mjs?wh-pwa=265e9f9d08f16e29';
+import {epicHeroUnitIds} from './compatibility-context.mjs?wh-pwa=265e9f9d08f16e29';
+import {getRecordedSourceIdentity,sameSourceEvidence,sourceSnapshot,copySourceEvidence} from '../source-refs-v2/source-refs.mjs?wh-pwa=265e9f9d08f16e29';
 
 const requireChoice=(ok,message)=>{if(!ok)throw new TypeError('Physical choice binding: '+message);};
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);

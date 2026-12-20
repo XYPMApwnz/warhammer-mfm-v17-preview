@@ -1,11 +1,11 @@
-import {createLifecycle} from '../army-book-app-v2/lifecycle.mjs?wh-pwa=21ae2ae66d408265';
-import {adaptGlobalGlossary} from '../army-book-app-v2/global-glossary.mjs?wh-pwa=21ae2ae66d408265';
-import {createReferenceContract} from '../army-book-app-v2/reference-contract.mjs?wh-pwa=21ae2ae66d408265';
-import {createReferencePresenter} from '../army-book-app-v2/reference-v1.mjs?wh-pwa=21ae2ae66d408265';
-import {createGlossaryCatalog} from '../army-book-app-v2/glossary-v1.mjs?wh-pwa=21ae2ae66d408265';
-import {decodeRoute,encodeRoute} from '../army-book-app-v2/route-context.mjs?wh-pwa=21ae2ae66d408265';
-import {positionV1Popup} from '../army-book-app-v2/popup-v1.mjs?wh-pwa=21ae2ae66d408265';
-import {createRuleTermLinker} from '../army-book-app-v2/rule-term-links.mjs?wh-pwa=21ae2ae66d408265';
+import {createLifecycle} from '../army-book-app-v2/lifecycle.mjs?wh-pwa=265e9f9d08f16e29';
+import {adaptGlobalGlossary} from '../army-book-app-v2/global-glossary.mjs?wh-pwa=265e9f9d08f16e29';
+import {createReferenceContract} from '../army-book-app-v2/reference-contract.mjs?wh-pwa=265e9f9d08f16e29';
+import {createReferencePresenter} from '../army-book-app-v2/reference-v1.mjs?wh-pwa=265e9f9d08f16e29';
+import {createGlossaryCatalog} from '../army-book-app-v2/glossary-v1.mjs?wh-pwa=265e9f9d08f16e29';
+import {decodeRoute,encodeRoute} from '../army-book-app-v2/route-context.mjs?wh-pwa=265e9f9d08f16e29';
+import {positionV1Popup} from '../army-book-app-v2/popup-v1.mjs?wh-pwa=265e9f9d08f16e29';
+import {createRuleTermLinker} from '../army-book-app-v2/rule-term-links.mjs?wh-pwa=265e9f9d08f16e29';
 
 /** Global catalog scope; canonical search/resolution/articles are the book reference contract. */
 export function mountGlobalGlossary(document,corpus,{root,entryURL,registryLabels={},coreRoutes=null,loadCoreRoutes=null}) {

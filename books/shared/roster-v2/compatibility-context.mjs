@@ -2,7 +2,7 @@
  * Own derived keywords remain available; another member's keywords never do.
  * Roster/battle conditions keep their existing component-relative context.
  */
-import {createKeywordAccess,keywordField} from './keywords.mjs?wh-pwa=21ae2ae66d408265';
+import {createKeywordAccess,keywordField} from './keywords.mjs?wh-pwa=265e9f9d08f16e29';
 /** Core 25.04 applies to the physical owner, including UNIT Upgrades.
  * Explicit profile bindings belong to this datasheet; attached components do not.
  * No book selector or source keyword is rewritten by this consumer rule. */

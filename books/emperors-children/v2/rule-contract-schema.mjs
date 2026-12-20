@@ -1,6 +1,6 @@
 /** Same typed EC schema in Node producers and browser consumers. */
-import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=21ae2ae66d408265';
-import {permissionStateFields} from './rule-contract-permission-declarations.mjs?wh-pwa=21ae2ae66d408265';
+import {createRuleContractSchema} from '../../shared/rule-contract-v2/schema.mjs?wh-pwa=265e9f9d08f16e29';
+import {permissionStateFields} from './rule-contract-permission-declarations.mjs?wh-pwa=265e9f9d08f16e29';
 export const bladeId='detachment-carnival-of-excess:enhancement:3';
 export const bladeField='selectedUpgrade:'+bladeId;
 export const finalStateFields={[bladeField]:{contextLevel:'ROSTER',valueType:'string'},

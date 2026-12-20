@@ -1,6 +1,6 @@
 /** Explicit, cloning producer boundary for canonical FIELD conditions.
  * Source evidence and Stratagem contracts are never interpreted or modified. */
-import {conditionDefinitions,conditionSpec,conditionIdentity,isCanonicalCondition,translateFieldArguments,declarationFieldArguments} from './conditions.mjs?wh-pwa=21ae2ae66d408265';
+import {conditionDefinitions,conditionSpec,conditionIdentity,isCanonicalCondition,translateFieldArguments,declarationFieldArguments} from './conditions.mjs?wh-pwa=265e9f9d08f16e29';
 
 const clone=structuredClone,own=(value,key)=>Object.hasOwn(value,key);
 const requireValue=(value,message)=>{if(!value)throw new TypeError('Condition compiler: '+message);};

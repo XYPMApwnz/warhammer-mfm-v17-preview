@@ -34,7 +34,7 @@ export function formatSourcesLine(metadata) {
 export function createSourceMetadataLoader({fetch=globalThis.fetch}={}) {
   let pending;
   const data=()=>pending ||= Promise.resolve().then(async()=>{
-    const response=await fetch(new URL('./generated/source-metadata.v1.json?wh-pwa=21ae2ae66d408265',import.meta.url));
+    const response=await fetch(new URL('./generated/source-metadata.v1.json?wh-pwa=265e9f9d08f16e29',import.meta.url));
     if(!response.ok)throw new TypeError('Source metadata unavailable');
     return validateMetadata(await response.json());
   }).catch(error=>{pending=undefined;throw error;});

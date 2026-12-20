@@ -1,6 +1,6 @@
-import {createRosterAttachmentService} from '../../shared/roster-v2/attachment-service.mjs?wh-pwa=21ae2ae66d408265';
-import {createCSMRosterImport} from './roster-import.mjs?wh-pwa=21ae2ae66d408265';
-import {buildCSMAttachmentInputs} from './roster-attachment-build.mjs?wh-pwa=21ae2ae66d408265';
+import {createRosterAttachmentService} from '../../shared/roster-v2/attachment-service.mjs?wh-pwa=265e9f9d08f16e29';
+import {createCSMRosterImport} from './roster-import.mjs?wh-pwa=265e9f9d08f16e29';
+import {buildCSMAttachmentInputs} from './roster-attachment-build.mjs?wh-pwa=265e9f9d08f16e29';
 
 /** Import + attachment structure only: no effects, effective datasheet or guide. */
 export function createCSMRosterAttachments(book,bindings) {

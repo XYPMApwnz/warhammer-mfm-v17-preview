@@ -1,4 +1,4 @@
-import {epicHeroUnitIds} from './compatibility-context.mjs?wh-pwa=21ae2ae66d408265';
+import {epicHeroUnitIds} from './compatibility-context.mjs?wh-pwa=265e9f9d08f16e29';
 
 export const epicHeroEnhancementWarning=(enhancement,unit)=>`${enhancement} on ${unit}: Core Rules 25.04 prohibits Enhancements on Epic Hero units. This Enhancement is not applied, and the imported army list is invalid. Imported points are retained.`;
 

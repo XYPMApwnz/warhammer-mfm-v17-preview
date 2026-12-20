@@ -1,6 +1,6 @@
 /** Export vocabulary only. Book declarations own names and legacy empty-input
  * policy; this check neither establishes army legality nor assigns a faction. */
-import {normalizeImportLabel} from './import.mjs?wh-pwa=21ae2ae66d408265';
+import {normalizeImportLabel} from './import.mjs?wh-pwa=265e9f9d08f16e29';
 
 export function createExportFactionCheck({factionIdentityLabels,allowNormalizedEmptyFaction=false}={}) {
   if(!Array.isArray(factionIdentityLabels)||!factionIdentityLabels.length||

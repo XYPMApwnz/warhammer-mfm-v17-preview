@@ -1,5 +1,5 @@
-import {applicationRouteURL} from './routes.mjs?wh-pwa=21ae2ae66d408265';
-import {createSourcesLine} from './source-metadata.mjs?wh-pwa=21ae2ae66d408265';
+import {applicationRouteURL} from './routes.mjs?wh-pwa=265e9f9d08f16e29';
+import {createSourcesLine} from './source-metadata.mjs?wh-pwa=265e9f9d08f16e29';
 
 const asset=name=>new URL(`../../../assets/${name}`,import.meta.url).href;
 const compare=(a,b)=>(a.order??100)-(b.order??100)||a.title.localeCompare(b.title,'en');
@@ -70,7 +70,7 @@ export function createHomePresenter({document,registry,entryURL}) {
     document.title=booksOnly?'Army Books · Warhammer 40,000':'Warhammer 40,000 Rules Library';
     const hero=el('section','hero');hero.append(el('p','eyebrow','Library // 11th Edition'));
     const title=el('h1');
-    if(booksOnly)title.textContent='Army Books';else title.append(document.createTextNode('In the grim darkness of the far future, there is only '),el('span','','KURILKA WAHAEBA'),document.createTextNode('.'));
+    if(booksOnly)title.textContent='Army Books';else title.append(document.createTextNode('In the grim darkness of the far future, there is only '),el('span','','war'),document.createTextNode('.'));
     hero.append(title,el('p','hero-copy','A unified reference for Core Rules, Army Books, shared terminology and roster-specific game guides.'));
     const library=el('section','library');library.setAttribute('aria-labelledby','home-library-title');
     const header=el('div','section-head'),libraryTitle=el('h2','','Library');libraryTitle.id='home-library-title';header.append(libraryTitle);library.append(header);
